@@ -1,0 +1,17 @@
+---
+import type { Post } from '../lib/posts';
+import { postSlug } from '../lib/posts';
+import { t, href, formatDate, type Lang } from '../i18n/ui';
+
+interface Props { post: Post; lang: Lang }
+const { post, lang } = Astro.props;
+const { title, description, date, category, cover, coverAlt } = post.data;
+---
+<a class="post-card" href={href(lang, `/posts/${postSlug(post)}`)}>
+  {cover && <img class="cover" src={cover} alt={coverAlt ?? ''} loading="lazy" width="200" height="150" />}
+  <div class="body">
+    <span class="meta">{t(lang, `cat.${category}`)} · <time datetime={date.toISOString()}>{formatDate(date, lang)}</time></span>
+    <h3>{title}</h3>
+    {description && <p>{description}</p>}
+  </div>
+</a>

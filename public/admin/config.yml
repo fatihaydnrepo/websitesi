@@ -1,0 +1,102 @@
+# Sveltia CMS ayarları — https://sveltiacms.app/docs
+backend:
+  name: github
+  repo: fatihaydnrepo/websitesi
+  branch: circleci-project-setup
+
+# Fotoğraflar public/uploads klasörüne kaydedilir, sitede /uploads/... olarak görünür
+media_folder: public/uploads
+public_folder: /uploads
+
+i18n:
+  structure: multiple_folders
+  locales: [en, tr]
+  default_locale: en
+
+collections:
+  - name: posts
+    label: Yazılar / Posts
+    label_singular: Yazı / Post
+    folder: src/content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: '{{slug}}'
+    i18n: true
+    summary: '{{title}} · {{category}} · {{date}}'
+    sortable_fields: [date, title, category]
+    fields:
+      - { name: title, label: Başlık / Title, widget: string, i18n: true }
+      - { name: description, label: Kısa özet / Summary, widget: text, required: false, i18n: true }
+      - { name: date, label: Tarih / Date, widget: datetime, time_format: false, format: 'YYYY-MM-DD', i18n: duplicate }
+      - name: category
+        label: Kategori / Category
+        widget: select
+        i18n: duplicate
+        options:
+          - { label: Gezi / Travel, value: travel }
+          - { label: Yemek / Food, value: food }
+          - { label: Notlar / Notes, value: notes }
+      - { name: cover, label: Kapak fotoğrafı / Cover, widget: image, required: false, i18n: duplicate }
+      - { name: coverAlt, label: Fotoğraf açıklaması / Cover alt text, widget: string, required: false, i18n: true }
+      - { name: draft, label: Taslak / Draft, widget: boolean, default: false, i18n: duplicate }
+      - { name: body, label: Yazı / Body, widget: markdown, i18n: true }
+
+  - name: settings
+    label: Profil / Profile
+    files:
+      - name: profile
+        label: Profil bilgileri
+        file: src/data/profile.json
+        format: json
+        fields:
+          - { name: name, label: Ad Soyad, widget: string }
+          - { name: photo, label: Profil fotoğrafı, widget: image }
+          - name: role
+            label: Ünvan
+            widget: object
+            fields:
+              - { name: en, label: English, widget: string }
+              - { name: tr, label: Türkçe, widget: string }
+          - name: intro
+            label: Ana sayfa tanıtımı
+            widget: object
+            fields:
+              - { name: en, label: English, widget: text }
+              - { name: tr, label: Türkçe, widget: text }
+          - name: about
+            label: Hakkımda metni
+            widget: object
+            fields:
+              - { name: en, label: English, widget: text }
+              - { name: tr, label: Türkçe, widget: text }
+          - name: now
+            label: Şu sıralar
+            widget: object
+            fields:
+              - { name: en, label: English, widget: list }
+              - { name: tr, label: Türkçe, widget: list }
+          - name: timeline
+            label: Yol haritası
+            widget: list
+            fields:
+              - { name: year, label: Yıl (EN), widget: string }
+              - { name: yearTr, label: Yıl (TR), widget: string }
+              - { name: en, label: English, widget: string }
+              - { name: tr, label: Türkçe, widget: string }
+          - name: skills
+            label: Yetenekler
+            widget: list
+            fields:
+              - { name: en, label: Grup (EN), widget: string }
+              - { name: tr, label: Grup (TR), widget: string }
+              - { name: items, label: Öğeler, widget: list }
+          - { name: certifications, label: Sertifikalar, widget: list }
+          - name: links
+            label: Bağlantılar
+            widget: object
+            fields:
+              - { name: email, label: E-posta, widget: string, required: false }
+              - { name: github, label: GitHub, widget: string, required: false }
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: linkedin, label: LinkedIn, widget: string, required: false }

@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts';
+import { t, href, categories, type Lang, type Category } from '../i18n/ui';
+
+interface Props { lang: Lang; category?: Category }
+const { lang, category } = Astro.props;
+const posts = await getPosts(lang, category);
+const title = category ? t(lang, `cat.${category}`) : t(lang, 'posts.title');
+---
+<Base lang={lang} title={title}>
+  <section class="section" style="gap: 24px">
+    <h1 class="page-title">{title}</h1>
+    <nav class="chips" aria-label={t(lang, 'posts.title')}>
+      <a class="chip" href={href(lang, '/posts')} aria-current={!category ? 'page' : undefined}>{t(lang, 'posts.all')}</a>
+      {categories.map((c) => (
+        <a class="chip" href={href(lang, `/category/${c}`)} aria-current={category === c ? 'page' : undefined}>{t(lang, `cat.${c}`)}</a>
+      ))}
+    </nav>
+  </section>
+  <section class="section" style="gap: 28px">
+    {posts.length ? posts.map((post) => <PostCard post={post} lang={lang} />) : <p>{t(lang, 'posts.empty')}</p>}
+  </section>
+</Base>

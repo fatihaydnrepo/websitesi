@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import profile from '../data/profile.json';
+import { getPosts } from '../lib/posts';
+import { t, href, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const latest = (await getPosts(lang)).slice(0, 3);
+const firstName = profile.name.split(' ')[0];
+---
+<Base lang={lang}>
+  <section class="hero">
+    <img src={profile.photo} alt={profile.name} width="140" height="140" />
+    <div>
+      <h1>{t(lang, 'home.hello')} {firstName}.</h1>
+      <p>{profile.intro[lang]}</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="now">
+    <h2 class="eyebrow" id="now">{t(lang, 'home.now')}</h2>
+    <ul class="list">{profile.now[lang].map((item) => <li>{item}</li>)}</ul>
+  </section>
+
+  <section class="section" aria-labelledby="latest" style="gap: 28px">
+    <div class="section-head">
+      <h2 class="eyebrow" id="latest">{t(lang, 'home.latest')}</h2>
+      <a href={href(lang, '/posts')} style="font-size: 15px">{t(lang, 'home.all')}</a>
+    </div>
+    {latest.length ? latest.map((post) => <PostCard post={post} lang={lang} />) : <p>{t(lang, 'posts.empty')}</p>}
+  </section>
+
+  <section class="section" aria-labelledby="timeline" style="border-top: 1px solid var(--line); padding-top: 32px">
+    <h2 class="eyebrow" id="timeline">{t(lang, 'home.timeline')}</h2>
+    <dl class="timeline">
+      {profile.timeline.map((row) => (<><dt>{lang === 'tr' ? row.yearTr : row.year}</dt><dd>{row[lang]}</dd></>))}
+    </dl>
+  </section>
+</Base>

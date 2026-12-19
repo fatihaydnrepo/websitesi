@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import profile from '../data/profile.json';
+import { t, href, switchPath, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  /** Diğer dildeki sayfa (yoksa aynı yolun karşılığı) */
+  altHref?: string;
+  image?: string;
+}
+
+const { lang, title, description, altHref, image } = Astro.props;
+const other: Lang = lang === 'en' ? 'tr' : 'en';
+const otherHref = altHref ?? switchPath(Astro.url.pathname, other);
+const pageTitle = title ? `${title} · ${profile.name}` : profile.name;
+const desc = description ?? profile.intro[lang];
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isCurrent = (p: string) => (path === p.replace(/\/$/, '') || (p !== href(lang, '/') && path.startsWith(p)) ? 'page' : undefined);
+const nav = [
+  { label: t(lang, 'nav.writing'), url: href(lang, '/posts') },
+  { label: t(lang, 'cat.travel'), url: href(lang, '/category/travel') },
+  { label: t(lang, 'cat.food'), url: href(lang, '/category/food') },
+  { label: t(lang, 'nav.about'), url: href(lang, '/about') },
+];
+const links = profile.links;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang={lang} href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="alternate" hreflang={other} href={new URL(otherHref, Astro.site)} />
+    <link rel="alternate" type="application/rss+xml" title={profile.name} href={href(lang, '/rss.xml')} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:image" content={new URL(image ?? profile.photo, Astro.site)} />
+    <meta property="og:locale" content={lang === 'tr' ? 'tr_TR' : 'en_GB'} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
+    <div class="wrap stack">
+      <header class="site-header">
+        <a class="brand" href={href(lang, '/')}>{profile.name}</a>
+        <nav class="site-nav" aria-label={lang === 'tr' ? 'Ana menü' : 'Main menu'}>
+          {nav.map((n) => <a href={n.url} aria-current={isCurrent(n.url)}>{n.label}</a>)}
+          <a class="lang-btn" href={otherHref} hreflang={other} lang={other} aria-label={t(lang, 'switch.label')}>{t(lang, 'switch.short')}</a>
+        </nav>
+      </header>
+      <main id="main" class="stack">
+        <slot />
+      </main>
+      <footer class="site-footer">
+        <span>© {new Date().getFullYear()} {profile.name}</span>
+        <nav aria-label="Links">
+          {links.email && <a href={`mailto:${links.email}`}>E-mail</a>}
+          {links.github && <a href={links.github} rel="me">GitHub</a>}
+          {links.linkedin && <a href={links.linkedin} rel="me">LinkedIn</a>}
+          {links.instagram && <a href={links.instagram} rel="me">Instagram</a>}
+          <a href={href(lang, '/rss.xml')}>{t(lang, 'footer.rss')}</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

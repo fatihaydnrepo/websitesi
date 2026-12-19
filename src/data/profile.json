@@ -1,0 +1,42 @@
+{
+  "name": "Fatih Aydın",
+  "photo": "/uploads/profile.jpg",
+  "role": { "en": "DevOps engineer", "tr": "DevOps mühendisi" },
+  "intro": {
+    "en": "I build and look after infrastructure: Kubernetes, CI/CD pipelines and monitoring. Here I write about the places I travel to, the things I cook and what I am working on.",
+    "tr": "Altyapı kuruyor ve ayakta tutuyorum: Kubernetes, CI/CD hatları ve izleme sistemleri. Burada gezdiğim yerleri, pişirdiklerimi ve üzerinde çalıştığım şeyleri yazıyorum."
+  },
+  "about": {
+    "en": "I have been working in DevOps and monitoring for several years, on projects with Azure DevOps, Kubernetes, Docker, RabbitMQ, Elasticsearch, New Relic, Jenkins, Redis, Huawei Cloud and Microsoft Azure. As a consultant I also led a small monitoring team. I like infrastructure that is automated, observable and boring in the best way, and I am always learning something new.\n\nOutside work I travel, cook and write about both here.",
+    "tr": "Birkaç yıldır DevOps ve izleme alanında çalışıyorum; Azure DevOps, Kubernetes, Docker, RabbitMQ, Elasticsearch, New Relic, Jenkins, Redis, Huawei Cloud ve Microsoft Azure ile projelerde yer aldım. Danışman olarak çalıştığım dönemde küçük bir izleme ekibine liderlik ettim. Otomatik, gözlemlenebilir ve en iyi anlamıyla sıkıcı altyapıları seviyorum; her zaman yeni bir şey öğreniyorum.\n\nİş dışında geziyor, yemek yapıyor ve ikisini de burada yazıyorum."
+  },
+  "now": {
+    "en": ["Building this site, step by step", "[Something you are learning]", "[Next trip]"],
+    "tr": ["Bu siteyi adım adım kuruyorum", "[Öğrendiğin bir şey]", "[Sıradaki gezi]"]
+  },
+  "timeline": [
+    { "year": "Now", "yearTr": "Şimdi", "en": "DevOps engineer: Kubernetes, Azure DevOps, monitoring", "tr": "DevOps mühendisi: Kubernetes, Azure DevOps, izleme" },
+    { "year": "2024", "yearTr": "2024", "en": "GitHub Foundations and Huawei Cloud certifications (HCCDA, HCCDP)", "tr": "GitHub Foundations ve Huawei Cloud sertifikaları (HCCDA, HCCDP)" },
+    { "year": "Earlier", "yearTr": "Önce", "en": "Led a small monitoring team as a consultant", "tr": "Danışman olarak küçük bir izleme ekibine liderlik ettim" }
+  ],
+  "skills": [
+    { "en": "Cloud & DevOps", "tr": "Bulut ve DevOps", "items": ["Azure DevOps", "Kubernetes", "Microsoft Azure", "Terraform", "Huawei Cloud"] },
+    { "en": "Monitoring & data", "tr": "İzleme ve veri", "items": ["Elasticsearch", "RabbitMQ", "Redis", "MSSQL", "Application Insights"] },
+    { "en": "Automation", "tr": "Otomasyon", "items": ["Bash", "Git", "Bitbucket", "Docker"] },
+    { "en": "Systems", "tr": "Sistemler", "items": ["Linux", "Windows"] }
+  ],
+  "certifications": [
+    "GitHub Foundations",
+    "Huawei Cloud HCCDA – Artificial Intelligence",
+    "Huawei Cloud HCCDA – Cloud Native",
+    "Huawei Cloud HCCDA – Tech Essentials",
+    "Huawei Cloud HCCDP – Solution Architectures",
+    "Huawei Cloud Developer Experts"
+  ],
+  "links": {
+    "email": "",
+    "github": "https://github.com/fatihaydnrepo",
+    "instagram": "",
+    "linkedin": ""
+  }
+}

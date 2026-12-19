@@ -1,0 +1,10 @@
+---
+import PostList from '../../../views/PostList.astro';
+import { categories, type Category } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return categories.map((category) => ({ params: { category } }));
+}
+const { category } = Astro.params as { category: Category };
+---
+<PostList lang="tr" category={category} />

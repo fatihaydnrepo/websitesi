@@ -1,0 +1,30 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { findTranslation, postSlug, type Post } from '../lib/posts';
+import { t, href, formatDate, type Lang } from '../i18n/ui';
+
+interface Props { post: Post; lang: Lang }
+const { post, lang } = Astro.props;
+const { Content } = await render(post);
+const { title, description, date, category, cover, coverAlt } = post.data;
+const other: Lang = lang === 'en' ? 'tr' : 'en';
+const translation = await findTranslation(post);
+const altHref = translation ? href(other, `/posts/${postSlug(translation)}`) : href(other, '/posts');
+---
+<Base lang={lang} title={title} description={description} altHref={altHref} image={cover}>
+  <article class="section" style="gap: 28px">
+    <a href={href(lang, '/posts')} style="font-size: 15px">{t(lang, 'post.back')}</a>
+    <header class="section" style="gap: 12px">
+      <span class="meta">
+        <a href={href(lang, `/category/${category}`)} style="color: inherit; text-decoration: none">{t(lang, `cat.${category}`)}</a>
+        · <time datetime={date.toISOString()}>{formatDate(date, lang)}</time>
+      </span>
+      <h1 class="page-title">{title}</h1>
+      {description && <p style="margin: 0; font-size: 19px; color: var(--soft)">{description}</p>}
+      {translation && <a href={altHref} hreflang={other} lang={other} style="font-size: 15px">{t(lang, 'post.translation')}</a>}
+    </header>
+    {cover && <img class="article-cover" src={cover} alt={coverAlt ?? ''} />}
+    <div class="prose"><Content /></div>
+  </article>
+</Base>
