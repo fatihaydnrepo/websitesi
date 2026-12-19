@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: process.env.SITE_URL ?? 'https://example.com',
   trailingSlash: 'ignore',
+  build: { assets: 'assets' },
   integrations: [sitemap()],
   i18n: {
     defaultLocale: 'en',
