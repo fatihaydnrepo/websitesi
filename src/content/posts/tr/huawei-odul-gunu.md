@@ -7,16 +7,22 @@ cover: /uploads/zirve-kapak.jpg
 coverAlt: Sahnede el sıkışma anı
 ---
 
-Şubat 2025, Bomonti'deki Hilton. Logosoft & Huawei Cloud İş Ortakları Zirvesi'ndeyim, boynumda yaka kartı, arkamda kocaman bir pano. Klasik etkinlik pozunu da verdim tabii.
+Zaman zaman günlük olarak taktığım bir Huawei Watch GT 5 var, hâlâ en sevdiğim saatlerden biri. Mağazadan almadım, sahneden aldım. Anlatayım.
+
+2024'ün Ağustos sonunda Huawei Cloud'un HCCDP sınavına girdim. Profesyonel seviye bir sertifika, benimki de Solution Architectures alanında. Kısaca şunu soruyor: bulutta bir sistem kuracaksan neyi nereye koyarsın?
+
+Altı ay sonra o sertifika beni Bomonti'deki Hilton'a götürdü. Logosoft ile Huawei Cloud'un iş ortakları zirvesi vardı, HCCDP için bana da ödül vereceklerdi. Tabii panonun önünde poz vermeden olmazdı.
 
 ![Zirve panosunun önünde](/uploads/zirve-pano.jpg)
 
-Öğleden akşama kadar bulut ve yapay zekâ konuşuldu. Dışarıdan sıkıcı gelebilir ama ben seviyorum bu işleri. En güzeli de aralarda aynı dertlerle uğraşan insanlarla tanışıp muhabbet etmekti.
+Burada gayet rahat duruyorum, bunu aklınızda tutun.
 
-Sonra sıra ödüllere geldi. Fotoğrafta rahat durduğuma bakmayın, adım okununca epey heyecanlandım. Sahneden sertifikam ve bir Huawei Watch GT 5 ile indim ve bu oldukça iyi hissettirdi. Saat hâlâ en sevdiklerimden biri, zaman zaman günlük olarak takıyorum. Sertifikayı takamıyorum maalesef.
+Öğleden akşama kadar bulut ve yapay zekâ konuşuldu. Ben en çok araları sevdim, çünkü aynı dertlerle uğraşan insanlarla orada tanışıp muhabbet ettik.
+
+Sonra sıra ödüllere geldi, adım okundu. Panonun önündeki o rahat adam gitti, yerine epey heyecanlı biri geldi. Sahneye çıktım, el sıkıştık, sertifikam ve saatle indim. Oldukça iyi hissettirdi.
 
 ![HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
 
-Peki bu HCCDP ne? Huawei Cloud'un profesyonel seviye geliştirici sertifikası. Benimki Solution Architectures, yani bulutta bir sistem kurarken neyi nereye koyacağını bilme kısmı. Sınava 2024'ün Ağustos sonunda girmiştim. Ucunda saat olduğunu bilsem daha erken girerdim.
+Sertifikayı kola takamıyorsunuz ama saati takabiliyorsunuz. Artık "saat güzelmiş" diyen olursa anlatacak hikâyem de var.
 
 O dönem bana destek olan herkese teşekkürler!
