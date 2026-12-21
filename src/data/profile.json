@@ -10,8 +10,8 @@
     "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
   },
   "about": {
-    "en": "Hi, I am Fatih. I love being on the road: discovering new places, meeting new people and tasting whatever the locals eat. Back home I try to recreate those dishes in my own kitchen. This blog is where I keep those stories, photos and recipes.\n\nFor work I am a Site Reliability and DevOps engineer with 4+ years of experience keeping production Kubernetes, CI/CD and observability running for banking, fintech and e-invoicing platforms. Now and then I write about that too.",
-    "tr": "Merhaba, ben Fatih. Yolda olmayı seviyorum: yeni yerler keşfetmek, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak. Eve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer.\n\nİş tarafında 4 yılı aşkın süredir Site Reliability ve DevOps mühendisi olarak bankacılık, fintek ve e-fatura platformlarında production Kubernetes, CI/CD ve izleme sistemlerini ayakta tutuyorum. Arada bunlar hakkında da yazıyorum."
+    "en": "Hi, I am Fatih. I love being on the road: discovering new places, meeting new people and tasting whatever the locals eat. Back home I try to recreate those dishes in my own kitchen. This blog is where I keep those stories, photos and recipes.\n\nFor work I am a Site Reliability and DevOps engineer with 4+ years of experience keeping production Kubernetes, CI/CD and observability running. Now and then I write about that too.",
+    "tr": "Merhaba, ben Fatih. Yolda olmayı seviyorum: yeni yerler keşfetmek, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak. Eve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer.\n\nİş tarafında 4 yılı aşkın süredir Site Reliability ve DevOps mühendisi olarak production Kubernetes, CI/CD ve izleme sistemlerini ayakta tutuyorum. Arada bunlar hakkında da yazıyorum."
   },
   "now": {
     "en": [
@@ -29,14 +29,14 @@
     {
       "year": "2025–",
       "yearTr": "2025–",
-      "en": "Site Reliability Engineer on an e-invoicing platform",
-      "tr": "Bir e-fatura platformunda Site Reliability Engineer"
+      "en": "Site Reliability Engineer",
+      "tr": "Site Reliability Engineer"
     },
     {
       "year": "2025",
       "yearTr": "2025",
-      "en": "DevOps engineer for banking and fintech: CI/CD and on-prem Kubernetes from scratch",
-      "tr": "Bankacılık ve fintekte DevOps mühendisi: sıfırdan CI/CD ve on-prem Kubernetes"
+      "en": "DevOps engineer: CI/CD and on-prem Kubernetes from scratch",
+      "tr": "DevOps mühendisi: sıfırdan CI/CD ve on-prem Kubernetes"
     },
     {
       "year": "2022–2025",
