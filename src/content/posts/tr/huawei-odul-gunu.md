@@ -3,7 +3,7 @@ title: Emeğimin sahneye çıktığı gün
 description: 26 Şubat 2025, Logosoft & Huawei Cloud İş Ortakları Zirvesi ve HCCDP sertifikamla gelen ödül.
 date: 2026-12-21
 category: notes
-cover: /uploads/zirve-sahne.jpg
+cover: /uploads/zirve-kapak.jpg
 coverAlt: Sahnede el sıkışma anı
 ---
 
