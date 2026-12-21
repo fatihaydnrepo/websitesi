@@ -2,6 +2,9 @@
 import Base from '../layouts/Base.astro';
 import profile from '../data/profile.json';
 import { t, type Lang } from '../i18n/ui';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const cvHash = createHash('sha1').update(readFileSync(`public${profile.cv}`)).digest('hex').slice(0, 8);
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -45,6 +48,6 @@ const blog = paras[paras.length - 1];
   <section class="section">
     <h2 class="eyebrow">{t(lang, 'about.contact')}</h2>
     <p style="margin-top: 0"><a href={`mailto:${profile.links.email}`}>{profile.links.email}</a> · <a href={profile.links.linkedin}>LinkedIn</a> · <a href={profile.links.medium}>Medium</a></p>
-    <p><a class="cv-btn" href={profile.cv} download>{t(lang, 'about.cv')} ↓</a></p>
+    <p><a class="cv-btn" href={`${profile.cv}?v=${cvHash}`} download>{t(lang, 'about.cv')} ↓</a></p>
   </section>
 </Base>
