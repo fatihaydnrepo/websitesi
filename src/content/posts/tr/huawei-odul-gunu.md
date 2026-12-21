@@ -13,7 +13,7 @@ coverAlt: Sahnede el sıkışma anı
 
 Öğleden akşama kadar bulut ve yapay zekâ konuşuldu. Benim için günün güzel tarafı, aralarda aynı işlerle uğraşan insanlarla tanışıp sohbet etmek oldu.
 
-Sıra ödüllere gelip adım okununca epey heyecanlandım. Sahneden sertifikam ve bir Huawei Watch GT 5 ile indim.
+Sıra ödüllere gelip adım okununca epey heyecanlandım. Sahneden sertifikam ve bir Huawei Watch GT 5 ile indim ve bu oldukça iyi hissettirdi.
 
 ![HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
 
