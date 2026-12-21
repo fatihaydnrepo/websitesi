@@ -109,3 +109,6 @@ a.duo-card:hover { border-color: var(--accent); }
   .home-hero, .duo { grid-template-columns: 1fr; }
   .home-hero img { max-height: 420px; }
 }
+
+.cv-btn { display: inline-block; margin-top: 16px; padding: 8px 16px; border: 1px solid var(--accent, #7a4a2b); border-radius: 999px; color: var(--accent, #7a4a2b); text-decoration: none; font-size: 0.9rem; }
+.cv-btn:hover { background: var(--accent, #7a4a2b); color: #fff; }
