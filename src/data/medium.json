@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Migrating Hundreds of Apps to Helm Without Touching What Runs",
+    "date": "2026-11-05",
+    "url": "https://medium.com/@devopsfatihh/migrating-300-apps-to-helm-without-touching-what-runs-0a246a9c37b7"
+  },
+  {
+    "title": "Kyverno Kurulumu",
+    "date": "2026-09-02",
+    "url": "https://medium.com/@devopsfatihh/kyverno-kurulum-65e2cded5340"
+  },
+  {
+    "title": "Azure DevOps Cloud’dan Azure DevOps Server’a Migration",
+    "date": "2025-08-15",
+    "url": "https://medium.com/@devopsfatihh/azure-devops-clouddan-on-premise-server-a-migration-e02b5845e1da"
+  },
+  {
+    "title": "Helm ile MetalLB Kurulumu",
+    "date": "2025-05-23",
+    "url": "https://medium.com/@devopsfatihh/metallb-helm-kurulumu-9b06ec2f87a5"
+  },
+  {
+    "title": "Azure Container Apps",
+    "date": "2023-09-04",
+    "url": "https://medium.com/@fatih_aydn/azure-container-apps-a206f6819834"
+  },
+  {
+    "title": "Redis Best Practises",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/redis-best-practises-176499df6515"
+  },
+  {
+    "title": "Jenkins Kurulumu Ve Monitoring Edilmesi",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/jenkins-kurulumu-ve-monitoring-edilmesi-15a7dca4fd04"
+  },
+  {
+    "title": "RabbitMQ Nedir?",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/rabbitmq-nedir-1b835d976ad"
+  },
+  {
+    "title": "RabbitMQ Cluster Kurulumu",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/rabbitmq-cluster-kurulumu-e3701ed17fda"
+  },
+  {
+    "title": "Elasticsearch Watcher",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/elasti%CC%87csearch-watcher-4ee521968a97"
+  },
+  {
+    "title": "Local Bilgisayara Prometheus Kurulumu",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/local-bilgisayara-prometheus-kurulumu-7e28abc51318"
+  },
+  {
+    "title": "The Junior DevOps Resume Challenge",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/readme-md-c26a307708c6"
+  },
+  {
+    "title": "Service Mesh",
+    "date": "2023-08-20",
+    "url": "https://medium.com/@fatih_aydn/service-mesh-c7c1978246ed"
+  }
+]

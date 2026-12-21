@@ -9,6 +9,8 @@ export const ui = {
   en: {
     'nav.writing': 'Writing',
     'nav.about': 'About',
+    'medium.title': 'Technical articles',
+    'medium.intro': 'Technical articles I wrote, newest first. My profile:',
     'cat.travel': 'Travel',
     'cat.food': 'Food',
     'cat.notes': 'Notes',
@@ -40,6 +42,8 @@ export const ui = {
   tr: {
     'nav.writing': 'Yazılar',
     'nav.about': 'Hakkımda',
+    'medium.title': 'Teknik yazılar',
+    'medium.intro': 'Yazdığım teknik yazılar, yeniden eskiye. Profilim:',
     'cat.travel': 'Gezi',
     'cat.food': 'Yemek',
     'cat.notes': 'Notlar',
