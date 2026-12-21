@@ -15,18 +15,20 @@
   },
   "now": {
     "en": [
-      "Keeping production Kubernetes reliable as an SRE",
-      "Building a disaster-recovery setup and automating routine ops",
-      "Learning more about observability and platform engineering",
+      "Keeping production systems reliable as an SRE",
       "Planning the next trip and writing about the last one",
-      "Trying new recipes at home every weekend"
+      "Trying a new recipe at home every weekend",
+      "Getting out on the bike whenever the weather allows",
+      "Walking around ancient cities and reading about their history",
+      "Practicing my English and meeting new people"
     ],
     "tr": [
-      "SRE olarak production Kubernetes'i ayakta tutuyorum",
-      "Felaket kurtarma (DR) ortamı kuruyor, rutin işleri otomatikleştiriyorum",
-      "Gözlemlenebilirlik ve platform mühendisliği üzerine çalışıyorum",
+      "SRE olarak production sistemlerini ayakta tutuyorum",
       "Bir sonraki geziyi planlıyor, öncekini yazıyorum",
-      "Her hafta sonu evde yeni bir tarif deniyorum"
+      "Her hafta sonu evde yeni bir tarif deniyorum",
+      "Hava izin verdikçe bisiklete atlıyorum",
+      "Antik şehirleri geziyor, tarihlerini okuyorum",
+      "İngilizcemi geliştiriyor, yeni insanlarla tanışıyorum"
     ]
   },
   "timeline": [
