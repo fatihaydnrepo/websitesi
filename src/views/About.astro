@@ -18,8 +18,7 @@ const blog = paras[paras.length - 1];
       <p style="margin-top: 8px">{profile.role[lang]}</p>
     </div>
   </section>
-  <section class="prose"><p>{hello}</p>
-  <p><a class="cv-btn" href={profile.cv} download>{t(lang, 'about.cv')} ↓</a></p></section>
+  <section class="prose"><p>{hello}</p></section>
 
   <section class="section">
     <h2 class="eyebrow">{t(lang, 'about.do')}</h2>
@@ -41,5 +40,11 @@ const blog = paras[paras.length - 1];
   <section class="section">
     <h2 class="eyebrow">{t(lang, 'about.blog')}</h2>
     <div class="prose"><p style="margin-top: 0">{blog}</p></div>
+  </section>
+
+  <section class="section">
+    <h2 class="eyebrow">{t(lang, 'about.contact')}</h2>
+    <p style="margin-top: 0"><a href={`mailto:${profile.links.email}`}>{profile.links.email}</a> · <a href={profile.links.linkedin}>LinkedIn</a></p>
+    <p><a class="cv-btn" href={profile.cv} download>{t(lang, 'about.cv')} ↓</a></p>
   </section>
 </Base>
