@@ -16,7 +16,7 @@ const years = [...new Set(articles.map((a) => a.date.slice(0, 4)))];
       <h2 class="eyebrow">{y}</h2>
       <dl class="timeline">
         {articles.filter((a) => a.date.startsWith(y)).map((a) => (
-          <><dt>{new Date(a.date).toLocaleDateString(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long' })}</dt><dd><a href={a.url} rel="noopener">{a.title} ↗</a></dd></>
+          <><dt>{new Date(a.date).toLocaleDateString(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long' })}</dt><dd><a href={a.url} rel="noopener">{lang === 'en' && a.titleEn ? a.titleEn : a.title} ↗</a>{lang === 'en' && a.lang === 'tr' && <span class="muted"> (in Turkish)</span>}{lang === 'tr' && a.lang === 'en' && <span class="muted"> (İngilizce)</span>}</dd></>
         ))}
       </dl>
     </section>

@@ -2,66 +2,86 @@
   {
     "title": "Migrating Hundreds of Apps to Helm Without Touching What Runs",
     "date": "2026-11-05",
-    "url": "https://medium.com/@devopsfatihh/migrating-300-apps-to-helm-without-touching-what-runs-0a246a9c37b7"
+    "url": "https://medium.com/@devopsfatihh/migrating-300-apps-to-helm-without-touching-what-runs-0a246a9c37b7",
+    "lang": "en"
   },
   {
     "title": "Kyverno Kurulumu",
     "date": "2026-09-02",
-    "url": "https://medium.com/@devopsfatihh/kyverno-kurulum-65e2cded5340"
+    "url": "https://medium.com/@devopsfatihh/kyverno-kurulum-65e2cded5340",
+    "titleEn": "Installing Kyverno",
+    "lang": "tr"
   },
   {
     "title": "Azure DevOps Cloud’dan Azure DevOps Server’a Migration",
     "date": "2025-08-15",
-    "url": "https://medium.com/@devopsfatihh/azure-devops-clouddan-on-premise-server-a-migration-e02b5845e1da"
+    "url": "https://medium.com/@devopsfatihh/azure-devops-clouddan-on-premise-server-a-migration-e02b5845e1da",
+    "titleEn": "Migrating from Azure DevOps Cloud to Azure DevOps Server",
+    "lang": "tr"
   },
   {
     "title": "Helm ile MetalLB Kurulumu",
     "date": "2025-05-23",
-    "url": "https://medium.com/@devopsfatihh/metallb-helm-kurulumu-9b06ec2f87a5"
+    "url": "https://medium.com/@devopsfatihh/metallb-helm-kurulumu-9b06ec2f87a5",
+    "titleEn": "Installing MetalLB with Helm",
+    "lang": "tr"
   },
   {
     "title": "Azure Container Apps",
     "date": "2023-09-04",
-    "url": "https://medium.com/@fatih_aydn/azure-container-apps-a206f6819834"
+    "url": "https://medium.com/@fatih_aydn/azure-container-apps-a206f6819834",
+    "lang": "tr"
   },
   {
     "title": "Redis Best Practises",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/redis-best-practises-176499df6515"
+    "url": "https://medium.com/@fatih_aydn/redis-best-practises-176499df6515",
+    "lang": "tr"
   },
   {
     "title": "Jenkins Kurulumu Ve Monitoring Edilmesi",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/jenkins-kurulumu-ve-monitoring-edilmesi-15a7dca4fd04"
+    "url": "https://medium.com/@fatih_aydn/jenkins-kurulumu-ve-monitoring-edilmesi-15a7dca4fd04",
+    "titleEn": "Installing and Monitoring Jenkins",
+    "lang": "tr"
   },
   {
     "title": "RabbitMQ Nedir?",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/rabbitmq-nedir-1b835d976ad"
+    "url": "https://medium.com/@fatih_aydn/rabbitmq-nedir-1b835d976ad",
+    "titleEn": "What Is RabbitMQ?",
+    "lang": "tr"
   },
   {
     "title": "RabbitMQ Cluster Kurulumu",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/rabbitmq-cluster-kurulumu-e3701ed17fda"
+    "url": "https://medium.com/@fatih_aydn/rabbitmq-cluster-kurulumu-e3701ed17fda",
+    "titleEn": "Setting Up a RabbitMQ Cluster",
+    "lang": "tr"
   },
   {
     "title": "Elasticsearch Watcher",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/elasti%CC%87csearch-watcher-4ee521968a97"
+    "url": "https://medium.com/@fatih_aydn/elasti%CC%87csearch-watcher-4ee521968a97",
+    "lang": "tr"
   },
   {
     "title": "Local Bilgisayara Prometheus Kurulumu",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/local-bilgisayara-prometheus-kurulumu-7e28abc51318"
+    "url": "https://medium.com/@fatih_aydn/local-bilgisayara-prometheus-kurulumu-7e28abc51318",
+    "titleEn": "Installing Prometheus on a Local Machine",
+    "lang": "tr"
   },
   {
     "title": "The Junior DevOps Resume Challenge",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/readme-md-c26a307708c6"
+    "url": "https://medium.com/@fatih_aydn/readme-md-c26a307708c6",
+    "lang": "tr"
   },
   {
     "title": "Service Mesh",
     "date": "2023-08-20",
-    "url": "https://medium.com/@fatih_aydn/service-mesh-c7c1978246ed"
+    "url": "https://medium.com/@fatih_aydn/service-mesh-c7c1978246ed",
+    "lang": "tr"
   }
 ]
