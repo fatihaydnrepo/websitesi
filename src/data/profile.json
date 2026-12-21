@@ -10,11 +10,12 @@
     "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
   },
   "about": {
-    "en": "I love being on the road. I like discovering new places, wandering through streets without a map, meeting new people and tasting whatever the locals eat. Some of my best memories are a small family restaurant, a long walk on a forest path or a chat with a stranger on a train.\n\nBack home I try to recreate those dishes in my own kitchen. Sometimes it works, sometimes it doesn't, but I always learn something. This blog is where I keep those stories, photos and recipes, so I don't forget them and so you can try them too.\n\nFor work I am a Site Reliability and DevOps engineer with 4+ years of experience. My job is to keep systems running, fast and safe: I run Kubernetes clusters, build CI/CD pipelines, set up monitoring and alerting, and when something breaks at night, I find out why and make sure it doesn't happen again.\n\nI enjoy building things from scratch: a deployment pipeline, a Kubernetes cluster, a small automation that saves the team an hour every week. I like clear dashboards, quiet on-call nights and well-written post-mortems. Now and then I write about what I learn here too.\n\nI live in İzmir, Türkiye, and I'm always up for a coffee, a good recipe or a travel tip.",
-    "tr": "Yolda olmayı seviyorum. Yeni yerler keşfetmek, haritasız sokaklarda kaybolmak, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak en sevdiğim şeyler. En güzel anılarım küçük bir aile lokantası, orman yolunda uzun bir yürüyüş ya da trende bir yabancıyla yapılan sohbet.\n\nEve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bazen tutuyor, bazen tutmuyor ama her seferinde bir şey öğreniyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer; hem ben unutmayayım hem siz de deneyin diye.\n\nİş tarafında 4 yılı aşkın süredir Site Reliability ve DevOps mühendisiyim. İşim sistemleri ayakta, hızlı ve güvenli tutmak: Kubernetes cluster'ları yönetiyorum, CI/CD pipeline'ları kuruyorum, izleme ve alarm sistemleri hazırlıyorum. Gece bir şey bozulursa nedenini bulup bir daha olmaması için çalışıyorum.\n\nSıfırdan bir şey kurmayı seviyorum: bir deployment pipeline'ı, bir Kubernetes cluster'ı ya da ekibe her hafta bir saat kazandıran küçük bir otomasyon. Net dashboard'lar, sakin nöbet geceleri ve iyi yazılmış post-mortem'ler hoşuma gidiyor. Öğrendiklerimi arada burada da yazıyorum.\n\nİzmir'de yaşıyorum; bir kahveye, güzel bir tarife ya da gezi önerisine her zaman varım."
+    "en": "I love being on the road. I like discovering new places, wandering through streets without a map, meeting new people and tasting whatever the locals eat. Some of my best memories are a small family restaurant, a long walk on a forest path or a chat with a stranger on a train.\n\nBack home I try to recreate those dishes in my own kitchen. Sometimes it works, sometimes it doesn't, but I always learn something. This blog is where I keep those stories, photos and recipes, so I don't forget them and so you can try them too.\n\nI taught myself software and moved into tech in 2022, starting with monitoring, then DevOps, now SRE. Today I have 4+ years of experience keeping systems running, fast and safe: I run Kubernetes clusters, build CI/CD pipelines, set up monitoring and alerting, and when something breaks at night, I find out why and make sure it doesn't happen again.\n\nI enjoy building things from scratch: a deployment pipeline, a Kubernetes cluster, a small automation that saves the team an hour every week. I like clear dashboards, quiet on-call nights and well-written post-mortems. Now and then I write about what I learn here too.\n\nI'm from İzmir, Türkiye, and these days I'm living in Malta for a while, working remotely and exploring the island. Outside work I like cycling, motorcycles, mountains and history, especially ancient Greece, Rome and Anatolia. I'm always up for a coffee, a good recipe or a travel tip.",
+    "tr": "Yolda olmayı seviyorum. Yeni yerler keşfetmek, haritasız sokaklarda kaybolmak, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak en sevdiğim şeyler. En güzel anılarım küçük bir aile lokantası, orman yolunda uzun bir yürüyüş ya da trende bir yabancıyla yapılan sohbet.\n\nEve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bazen tutuyor, bazen tutmuyor ama her seferinde bir şey öğreniyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer; hem ben unutmayayım hem siz de deneyin diye.\n\nYazılımı kendi kendime öğrendim ve 2022'de teknolojiye geçtim: önce monitoring, sonra DevOps, şimdi SRE. 4 yılı aşkın süredir sistemleri ayakta, hızlı ve güvenli tutuyorum: Kubernetes cluster'ları yönetiyorum, CI/CD pipeline'ları kuruyorum, izleme ve alarm sistemleri hazırlıyorum. Gece bir şey bozulursa nedenini bulup bir daha olmaması için çalışıyorum.\n\nSıfırdan bir şey kurmayı seviyorum: bir deployment pipeline'ı, bir Kubernetes cluster'ı ya da ekibe her hafta bir saat kazandıran küçük bir otomasyon. Net dashboard'lar, sakin nöbet geceleri ve iyi yazılmış post-mortem'ler hoşuma gidiyor. Öğrendiklerimi arada burada da yazıyorum.\n\nİzmirliyim; şu sıralar bir süreliğine Malta'dayım, uzaktan çalışıyor ve adayı geziyorum. İş dışında bisiklet, motosiklet, dağ ve tarih seviyorum; özellikle antik Yunan, Roma ve Anadolu. Bir kahveye, güzel bir tarife ya da gezi önerisine her zaman varım."
   },
   "now": {
     "en": [
+      "Living in Malta for a while, working remotely",
       "Keeping production Kubernetes reliable as an SRE",
       "Building a disaster-recovery setup and automating routine ops",
       "Learning more about OpenTelemetry and platform engineering",
@@ -22,6 +23,7 @@
       "Trying new recipes at home every weekend"
     ],
     "tr": [
+      "Bir süreliğine Malta'dayım, uzaktan çalışıyorum",
       "SRE olarak production Kubernetes'i ayakta tutuyorum",
       "Felaket kurtarma (DR) ortamı kuruyor, rutin işleri otomatikleştiriyorum",
       "OpenTelemetry ve platform mühendisliği üzerine çalışıyorum",
@@ -45,14 +47,8 @@
     {
       "year": "2022–2025",
       "yearTr": "2022–2025",
-      "en": "DevOps consultant and monitoring team lead: APM, dashboards and alerting for many projects",
-      "tr": "DevOps danışmanı ve izleme ekibi lideri: birçok projede APM, dashboard ve alarm kurulumu"
-    },
-    {
-      "year": "2024",
-      "yearTr": "2024",
-      "en": "Graduated from İzmir Democracy University",
-      "tr": "İzmir Demokrasi Üniversitesi’nden mezun oldum"
+      "en": "Started with monitoring, then DevOps consultant and monitoring team lead",
+      "tr": "Monitoring ile başladım, sonra DevOps danışmanı ve izleme ekibi lideri"
     }
   ],
   "skills": [
@@ -125,14 +121,22 @@
       "Cooking",
       "Discovering new places",
       "Meeting new people",
-      "Learning new technologies"
+      "Learning new technologies",
+      "Cycling",
+      "Motorcycles",
+      "Mountains",
+      "History"
     ],
     "tr": [
       "Gezmek",
       "Yemek yapmak",
       "Yeni yerler keşfetmek",
       "Yeni insanlarla tanışmak",
-      "Yeni teknolojiler öğrenmek"
+      "Yeni teknolojiler öğrenmek",
+      "Bisiklet",
+      "Motosiklet",
+      "Dağ",
+      "Tarih"
     ]
   },
   "hero": "/uploads/hero.jpg",
