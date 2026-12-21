@@ -9,13 +9,30 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const latest = (await getPosts(lang)).slice(0, 3);
 const firstName = profile.name.split(' ')[0];
+const tr = lang === 'tr';
 ---
-<Base lang={lang}>
-  <section class="hero">
-    <img src={profile.photo} alt={profile.name} width="140" height="140" />
-    <div>
+<Base lang={lang} image={profile.hero}>
+  <section class="home-hero">
+    <img src={profile.hero} alt={profile.heroAlt[lang]} width="480" height="600" />
+    <div class="home-hero-text">
       <h1>{t(lang, 'home.hello')} {firstName}.</h1>
-      <p>{profile.intro[lang]}</p>
+      <p class="line"><span class="tag">{tr ? 'İş' : 'Work'}</span>{profile.workLine[lang]}</p>
+      <p class="line"><span class="tag">{tr ? 'Hayat' : 'Life'}</span>{profile.lifeLine[lang]}</p>
+    </div>
+  </section>
+
+  <section class="duo">
+    <a class="duo-card" href={href(lang, '/about')}>
+      <span class="eyebrow">{tr ? 'İş' : 'Work'}</span>
+      <strong>{profile.role[lang]}</strong>
+      <span>Kubernetes · CI/CD · Observability</span>
+      <span class="more">{tr ? 'Deneyim ve yetenekler →' : 'Experience and skills →'}</span>
+    </a>
+    <div class="duo-card">
+      <span class="eyebrow">{tr ? 'Hayat' : 'Life'}</span>
+      <strong>{tr ? 'Gezi ve yemek' : 'Travel & food'}</strong>
+      <span>{tr ? 'Gezdiğim yerler, pişirdiklerim.' : 'Places I go, things I cook.'}</span>
+      <span class="more"><a href={href(lang, '/category/travel')}>{t(lang, 'cat.travel')} →</a> <a href={href(lang, '/category/food')}>{t(lang, 'cat.food')} →</a></span>
     </div>
   </section>
 
@@ -30,12 +47,5 @@ const firstName = profile.name.split(' ')[0];
       <a href={href(lang, '/posts')} style="font-size: 15px">{t(lang, 'home.all')}</a>
     </div>
     {latest.length ? latest.map((post) => <PostCard post={post} lang={lang} />) : <p>{t(lang, 'posts.empty')}</p>}
-  </section>
-
-  <section class="section" aria-labelledby="timeline" style="border-top: 1px solid var(--line); padding-top: 32px">
-    <h2 class="eyebrow" id="timeline">{t(lang, 'home.timeline')}</h2>
-    <dl class="timeline">
-      {profile.timeline.map((row) => (<><dt>{lang === 'tr' ? row.yearTr : row.year}</dt><dd>{row[lang]}</dd></>))}
-    </dl>
   </section>
 </Base>

@@ -92,3 +92,20 @@ img { max-width: 100%; height: auto; display: block; }
   .post-card .cover { width: 100%; }
   .timeline { grid-template-columns: 80px 1fr; }
 }
+
+/* Ana sayfa */
+.home-hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; align-items: center; }
+.home-hero img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; background: var(--tile); }
+.home-hero h1 { margin: 0 0 20px; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 6vw, 52px); line-height: 1.05; }
+.home-hero .line { margin: 0 0 14px; font-size: 18px; color: var(--soft); display: flex; gap: 12px; align-items: baseline; }
+.tag { flex: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); min-width: 44px; }
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.duo-card { display: flex; flex-direction: column; gap: 6px; padding: 24px; border: 1px solid var(--line); border-radius: 14px; color: var(--text); text-decoration: none; background: #fbf9f5; }
+a.duo-card:hover { border-color: var(--accent); }
+.duo-card strong { font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.duo-card span { color: var(--soft); font-size: 15px; }
+.duo-card .more { margin-top: 8px; color: var(--accent); font-weight: 500; display: flex; gap: 16px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .home-hero, .duo { grid-template-columns: 1fr; }
+  .home-hero img { max-height: 420px; }
+}
