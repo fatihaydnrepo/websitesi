@@ -17,6 +17,10 @@ const paragraphs = profile.about[lang].split(/\n\n+/);
   </section>
   <section class="prose">{paragraphs.map((p) => <p>{p}</p>)}</section>
   <section class="section">
+    <h2 class="eyebrow">{t(lang, 'about.loves')}</h2>
+    <ul class="chips" style="list-style: none; margin: 0; padding: 0">{profile.loves[lang].map((x) => <li class="chip">{x}</li>)}</ul>
+  </section>
+  <section class="section">
     <h2 class="eyebrow">{t(lang, 'home.timeline')}</h2>
     <dl class="timeline">
       {profile.timeline.map((row) => (<><dt>{lang === 'tr' ? row.yearTr : row.year}</dt><dd>{row[lang]}</dd></>))}
@@ -27,9 +31,5 @@ const paragraphs = profile.about[lang].split(/\n\n+/);
     <dl class="timeline" style="grid-template-columns: minmax(120px, 180px) 1fr">
       {profile.skills.map((g) => (<><dt>{g[lang]}</dt><dd>{g.items.join(', ')}</dd></>))}
     </dl>
-  </section>
-  <section class="section">
-    <h2 class="eyebrow">{t(lang, 'about.certs')}</h2>
-    <ul class="list">{profile.certifications.map((c) => <li>{c}</li>)}</ul>
   </section>
 </Base>

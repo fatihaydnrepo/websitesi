@@ -1,29 +1,94 @@
 {
   "name": "Fatih Aydın",
   "photo": "/uploads/profile.jpg",
-  "role": { "en": "DevOps engineer", "tr": "DevOps mühendisi" },
+  "role": {
+    "en": "DevOps engineer",
+    "tr": "DevOps mühendisi"
+  },
   "intro": {
-    "en": "I build and look after infrastructure: Kubernetes, CI/CD pipelines and monitoring. Here I write about the places I travel to, the things I cook and what I am working on.",
-    "tr": "Altyapı kuruyor ve ayakta tutuyorum: Kubernetes, CI/CD hatları ve izleme sistemleri. Burada gezdiğim yerleri, pişirdiklerimi ve üzerinde çalıştığım şeyleri yazıyorum."
+    "en": "I write about the places I travel to, the food I cook and the things I build. By day I am a DevOps engineer.",
+    "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri DevOps mühendisiyim."
   },
   "about": {
-    "en": "I have been working in DevOps and monitoring for several years, on projects with Azure DevOps, Kubernetes, Docker, RabbitMQ, Elasticsearch, New Relic, Jenkins, Redis, Huawei Cloud and Microsoft Azure. As a consultant I also led a small monitoring team. I like infrastructure that is automated, observable and boring in the best way, and I am always learning something new.\n\nOutside work I travel, cook and write about both here.",
-    "tr": "Birkaç yıldır DevOps ve izleme alanında çalışıyorum; Azure DevOps, Kubernetes, Docker, RabbitMQ, Elasticsearch, New Relic, Jenkins, Redis, Huawei Cloud ve Microsoft Azure ile projelerde yer aldım. Danışman olarak çalıştığım dönemde küçük bir izleme ekibine liderlik ettim. Otomatik, gözlemlenebilir ve en iyi anlamıyla sıkıcı altyapıları seviyorum; her zaman yeni bir şey öğreniyorum.\n\nİş dışında geziyor, yemek yapıyor ve ikisini de burada yazıyorum."
+    "en": "Hi, I am Fatih. I love being on the road: discovering new places, meeting new people and tasting whatever the locals eat. Back home I try to recreate those dishes in my own kitchen. This blog is where I keep those stories, photos and recipes.\n\nFor work I am a DevOps engineer. I build and run cloud infrastructure with Kubernetes, CI/CD pipelines and monitoring, and now and then I write about that too.",
+    "tr": "Merhaba, ben Fatih. Yolda olmayı seviyorum: yeni yerler keşfetmek, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak. Eve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer.\n\nİş tarafında DevOps mühendisiyim. Kubernetes, CI/CD hatları ve izleme sistemleriyle bulut altyapısı kurup işletiyorum; arada bunlar hakkında da yazıyorum."
   },
   "now": {
-    "en": ["Building this site, step by step", "[Something you are learning]", "[Next trip]"],
-    "tr": ["Bu siteyi adım adım kuruyorum", "[Öğrendiğin bir şey]", "[Sıradaki gezi]"]
+    "en": [
+      "Running cloud infrastructure as a DevOps engineer",
+      "Writing about my trips and recipes here",
+      "[Next trip]"
+    ],
+    "tr": [
+      "DevOps mühendisi olarak bulut altyapısı işletiyorum",
+      "Gezilerimi ve tariflerimi burada yazıyorum",
+      "[Sıradaki gezi]"
+    ]
   },
   "timeline": [
-    { "year": "Now", "yearTr": "Şimdi", "en": "DevOps engineer: Kubernetes, Azure DevOps, monitoring", "tr": "DevOps mühendisi: Kubernetes, Azure DevOps, izleme" },
-    { "year": "2024", "yearTr": "2024", "en": "GitHub Foundations and Huawei Cloud certifications (HCCDA, HCCDP)", "tr": "GitHub Foundations ve Huawei Cloud sertifikaları (HCCDA, HCCDP)" },
-    { "year": "Earlier", "yearTr": "Önce", "en": "Led a small monitoring team as a consultant", "tr": "Danışman olarak küçük bir izleme ekibine liderlik ettim" }
+    {
+      "year": "Now",
+      "yearTr": "Şimdi",
+      "en": "DevOps engineer: Kubernetes, Azure DevOps, monitoring",
+      "tr": "DevOps mühendisi: Kubernetes, Azure DevOps, izleme"
+    },
+    {
+      "year": "2024",
+      "yearTr": "2024",
+      "en": "GitHub Foundations and Huawei Cloud certifications (HCCDA, HCCDP)",
+      "tr": "GitHub Foundations ve Huawei Cloud sertifikaları (HCCDA, HCCDP)"
+    },
+    {
+      "year": "Earlier",
+      "yearTr": "Önce",
+      "en": "Led a small monitoring team as a consultant",
+      "tr": "Danışman olarak küçük bir izleme ekibine liderlik ettim"
+    }
   ],
   "skills": [
-    { "en": "Cloud & DevOps", "tr": "Bulut ve DevOps", "items": ["Azure DevOps", "Kubernetes", "Microsoft Azure", "Terraform", "Huawei Cloud"] },
-    { "en": "Monitoring & data", "tr": "İzleme ve veri", "items": ["Elasticsearch", "RabbitMQ", "Redis", "MSSQL", "Application Insights"] },
-    { "en": "Automation", "tr": "Otomasyon", "items": ["Bash", "Git", "Bitbucket", "Docker"] },
-    { "en": "Systems", "tr": "Sistemler", "items": ["Linux", "Windows"] }
+    {
+      "en": "Cloud & DevOps",
+      "tr": "Bulut ve DevOps",
+      "items": [
+        "Kubernetes",
+        "Helm",
+        "Azure DevOps",
+        "Jenkins",
+        "Terraform",
+        "Microsoft Azure",
+        "Huawei Cloud"
+      ]
+    },
+    {
+      "en": "Monitoring & data",
+      "tr": "İzleme ve veri",
+      "items": [
+        "Elasticsearch",
+        "Prometheus",
+        "Zabbix",
+        "Application Insights",
+        "RabbitMQ",
+        "Redis",
+        "MSSQL"
+      ]
+    },
+    {
+      "en": "Automation",
+      "tr": "Otomasyon",
+      "items": [
+        "Bash",
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "en": "Systems",
+      "tr": "Sistemler",
+      "items": [
+        "Linux",
+        "Windows"
+      ]
+    }
   ],
   "certifications": [
     "GitHub Foundations",
@@ -38,5 +103,21 @@
     "github": "https://github.com/fatihaydnrepo",
     "instagram": "",
     "linkedin": ""
+  },
+  "loves": {
+    "en": [
+      "Traveling",
+      "Cooking",
+      "Discovering new places",
+      "Meeting new people",
+      "Learning new technologies"
+    ],
+    "tr": [
+      "Gezmek",
+      "Yemek yapmak",
+      "Yeni yerler keşfetmek",
+      "Yeni insanlarla tanışmak",
+      "Yeni teknolojiler öğrenmek"
+    ]
   }
 }

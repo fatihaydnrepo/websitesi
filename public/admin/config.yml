@@ -70,6 +70,12 @@ collections:
             fields:
               - { name: en, label: English, widget: text }
               - { name: tr, label: Türkçe, widget: text }
+          - name: loves
+            label: Sevdiğim şeyler
+            widget: object
+            fields:
+              - { name: en, label: English, widget: list }
+              - { name: tr, label: Türkçe, widget: list }
           - name: now
             label: Şu sıralar
             widget: object
