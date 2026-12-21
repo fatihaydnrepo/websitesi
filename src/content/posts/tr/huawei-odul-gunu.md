@@ -13,9 +13,9 @@ coverAlt: Sahnede el sıkışma anı
 
 Öğleden akşama kadar bulut ve yapay zekâ konuşuldu. Benim için günün güzel tarafı, aralarda aynı işlerle uğraşan insanlarla tanışıp sohbet etmek oldu.
 
-Sıra ödüllere gelip adım okununca epey heyecanlandım. Sahneden çerçeveli sertifikam ve bir Huawei Watch GT 5 ile indim, masaya oturunca da ilk iş bu fotoğrafı çektim.
+Sıra ödüllere gelip adım okununca epey heyecanlandım. Sahneden sertifikam ve bir Huawei Watch GT 5 ile indim.
 
-![Çerçeveli HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
+![HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
 
 HCCDP'yi bilmeyenler için: Huawei Cloud'un profesyonel seviyedeki geliştirici sertifikası. Benimki Solution Architectures alanında, yani konusu bulutta bir sistemin mimarisini kurmak. Sınavına 2024'ün Ağustos sonunda girmiştim, ödül de altı ay sonra geldi.
 
