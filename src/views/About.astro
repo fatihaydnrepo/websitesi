@@ -5,31 +5,35 @@ import { t, type Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const paragraphs = profile.about[lang].split(/\n\n+/);
+const [hello, ...work] = profile.about[lang].split(/\n\n+/);
 ---
 <Base lang={lang} title={t(lang, 'about.title')}>
   <section class="hero">
     <img src={profile.photo} alt={profile.name} width="140" height="140" />
     <div>
-      <h1 class="page-title">{t(lang, 'about.title')}</h1>
-      <p style="margin-top: 8px">{profile.name} · {profile.role[lang]}</p>
+      <h1 class="page-title">{t(lang, 'home.hello')} {profile.name.split(' ')[0]}.</h1>
+      <p style="margin-top: 8px">{profile.role[lang]}</p>
     </div>
   </section>
-  <section class="prose">{paragraphs.map((p) => <p>{p}</p>)}</section>
+  <section class="prose"><p>{hello}</p></section>
+
   <section class="section">
-    <h2 class="eyebrow">{t(lang, 'about.loves')}</h2>
-    <ul class="chips" style="list-style: none; margin: 0; padding: 0">{profile.loves[lang].map((x) => <li class="chip">{x}</li>)}</ul>
+    <h2 class="eyebrow">{t(lang, 'about.do')}</h2>
+    <div class="prose">{work.map((p) => <p style="margin-top: 0">{p}</p>)}</div>
+    <dl class="timeline" style="grid-template-columns: minmax(120px, 180px) 1fr">
+      {profile.skills.map((g) => (<><dt>{g[lang]}</dt><dd>{g.items.join(', ')}</dd></>))}
+    </dl>
   </section>
+
   <section class="section">
-    <h2 class="eyebrow">{t(lang, 'home.timeline')}</h2>
+    <h2 class="eyebrow">{t(lang, 'about.been')}</h2>
     <dl class="timeline">
       {profile.timeline.map((row) => (<><dt>{lang === 'tr' ? row.yearTr : row.year}</dt><dd>{row[lang]}</dd></>))}
     </dl>
   </section>
+
   <section class="section">
-    <h2 class="eyebrow">{t(lang, 'about.skills')}</h2>
-    <dl class="timeline" style="grid-template-columns: minmax(120px, 180px) 1fr">
-      {profile.skills.map((g) => (<><dt>{g[lang]}</dt><dd>{g.items.join(', ')}</dd></>))}
-    </dl>
+    <h2 class="eyebrow">{t(lang, 'about.loves')}</h2>
+    <ul class="chips" style="list-style: none; margin: 0; padding: 0">{profile.loves[lang].map((x) => <li class="chip">{x}</li>)}</ul>
   </section>
 </Base>
