@@ -5,7 +5,9 @@ import { t, type Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const [hello, ...work] = profile.about[lang].split(/\n\n+/);
+const paras = profile.about[lang].split(/\n\n+/);
+const hello = [...paras.slice(0, 2), ...paras.slice(4)];
+const work = paras.slice(2, 4);
 ---
 <Base lang={lang} title={t(lang, 'about.title')}>
   <section class="hero">
@@ -15,7 +17,7 @@ const [hello, ...work] = profile.about[lang].split(/\n\n+/);
       <p style="margin-top: 8px">{profile.role[lang]}</p>
     </div>
   </section>
-  <section class="prose"><p>{hello}</p></section>
+  <section class="prose">{hello.map((p) => <p>{p}</p>)}</section>
 
   <section class="section">
     <h2 class="eyebrow">{t(lang, 'about.do')}</h2>
