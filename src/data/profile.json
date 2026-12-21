@@ -2,91 +2,102 @@
   "name": "Fatih Aydın",
   "photo": "/uploads/profile.jpg",
   "role": {
-    "en": "DevOps engineer",
-    "tr": "DevOps mühendisi"
+    "en": "Site Reliability Engineer",
+    "tr": "Site Reliability Engineer (SRE)"
   },
   "intro": {
-    "en": "I write about the places I travel to, the food I cook and the things I build. By day I am a DevOps engineer.",
-    "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri DevOps mühendisiyim."
+    "en": "I write about the places I travel to, the food I cook and the things I build. By day I am a Site Reliability Engineer.",
+    "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
   },
   "about": {
-    "en": "Hi, I am Fatih. I love being on the road: discovering new places, meeting new people and tasting whatever the locals eat. Back home I try to recreate those dishes in my own kitchen. This blog is where I keep those stories, photos and recipes.\n\nFor work I am a DevOps engineer. I build and run cloud infrastructure with Kubernetes, CI/CD pipelines and monitoring, and now and then I write about that too.",
-    "tr": "Merhaba, ben Fatih. Yolda olmayı seviyorum: yeni yerler keşfetmek, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak. Eve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer.\n\nİş tarafında DevOps mühendisiyim. Kubernetes, CI/CD hatları ve izleme sistemleriyle bulut altyapısı kurup işletiyorum; arada bunlar hakkında da yazıyorum."
+    "en": "Hi, I am Fatih. I love being on the road: discovering new places, meeting new people and tasting whatever the locals eat. Back home I try to recreate those dishes in my own kitchen. This blog is where I keep those stories, photos and recipes.\n\nFor work I am a Site Reliability and DevOps engineer with 4+ years of experience keeping production Kubernetes, CI/CD and observability running for banking, fintech and e-invoicing platforms. Now and then I write about that too.",
+    "tr": "Merhaba, ben Fatih. Yolda olmayı seviyorum: yeni yerler keşfetmek, yeni insanlarla tanışmak ve oralıların ne yediğini tatmak. Eve dönünce o tatları kendi mutfağımda yeniden yapmaya çalışıyorum. Bu blog o hikâyeleri, fotoğrafları ve tarifleri biriktirdiğim yer.\n\nİş tarafında 4 yılı aşkın süredir Site Reliability ve DevOps mühendisi olarak bankacılık, fintek ve e-fatura platformlarında production Kubernetes, CI/CD ve izleme sistemlerini ayakta tutuyorum. Arada bunlar hakkında da yazıyorum."
   },
   "now": {
     "en": [
-      "Running cloud infrastructure as a DevOps engineer",
+      "Keeping production systems reliable as an SRE",
       "Writing about my trips and recipes here",
       "[Next trip]"
     ],
     "tr": [
-      "DevOps mühendisi olarak bulut altyapısı işletiyorum",
+      "SRE olarak production sistemlerini ayakta tutuyorum",
       "Gezilerimi ve tariflerimi burada yazıyorum",
       "[Sıradaki gezi]"
     ]
   },
   "timeline": [
     {
-      "year": "Now",
-      "yearTr": "Şimdi",
-      "en": "DevOps engineer: Kubernetes, Azure DevOps, monitoring",
-      "tr": "DevOps mühendisi: Kubernetes, Azure DevOps, izleme"
+      "year": "2025–",
+      "yearTr": "2025–",
+      "en": "Site Reliability Engineer on an e-invoicing platform",
+      "tr": "Bir e-fatura platformunda Site Reliability Engineer"
+    },
+    {
+      "year": "2025",
+      "yearTr": "2025",
+      "en": "DevOps engineer for banking and fintech: CI/CD and on-prem Kubernetes from scratch",
+      "tr": "Bankacılık ve fintekte DevOps mühendisi: sıfırdan CI/CD ve on-prem Kubernetes"
+    },
+    {
+      "year": "2022–2025",
+      "yearTr": "2022–2025",
+      "en": "DevOps consultant and monitoring team lead",
+      "tr": "DevOps danışmanı ve izleme ekibi lideri"
     },
     {
       "year": "2024",
       "yearTr": "2024",
-      "en": "GitHub Foundations and Huawei Cloud certifications (HCCDA, HCCDP)",
-      "tr": "GitHub Foundations ve Huawei Cloud sertifikaları (HCCDA, HCCDP)"
-    },
-    {
-      "year": "Earlier",
-      "yearTr": "Önce",
-      "en": "Led a small monitoring team as a consultant",
-      "tr": "Danışman olarak küçük bir izleme ekibine liderlik ettim"
+      "en": "Graduated from İzmir Democracy University",
+      "tr": "İzmir Demokrasi Üniversitesi’nden mezun oldum"
     }
   ],
   "skills": [
     {
-      "en": "Cloud & DevOps",
-      "tr": "Bulut ve DevOps",
+      "en": "Kubernetes",
+      "tr": "Kubernetes",
       "items": [
-        "Kubernetes",
+        "RKE2",
+        "Rancher",
         "Helm",
-        "Azure DevOps",
+        "Docker",
+        "Harbor",
+        "Trivy",
+        "Kyverno"
+      ]
+    },
+    {
+      "en": "CI/CD & IaC",
+      "tr": "CI/CD ve IaC",
+      "items": [
         "Jenkins",
+        "Azure DevOps",
         "Terraform",
         "Microsoft Azure",
         "Huawei Cloud"
       ]
     },
     {
-      "en": "Monitoring & data",
-      "tr": "İzleme ve veri",
+      "en": "Observability",
+      "tr": "İzleme",
       "items": [
-        "Elasticsearch",
+        "Dynatrace",
         "Prometheus",
+        "Grafana",
+        "ELK",
+        "Loki",
         "Zabbix",
-        "Application Insights",
-        "RabbitMQ",
+        "OpenTelemetry"
+      ]
+    },
+    {
+      "en": "Data & messaging",
+      "tr": "Veri ve mesajlaşma",
+      "items": [
+        "MSSQL",
+        "MongoDB",
+        "PostgreSQL",
         "Redis",
-        "MSSQL"
-      ]
-    },
-    {
-      "en": "Automation",
-      "tr": "Otomasyon",
-      "items": [
-        "Bash",
-        "Docker",
-        "Git"
-      ]
-    },
-    {
-      "en": "Systems",
-      "tr": "Sistemler",
-      "items": [
-        "Linux",
-        "Windows"
+        "RabbitMQ"
       ]
     }
   ],
