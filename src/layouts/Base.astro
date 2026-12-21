@@ -62,6 +62,7 @@ const links = profile.links;
           {links.email && <a href={`mailto:${links.email}`}>E-mail</a>}
           {links.github && <a href={links.github} rel="me">GitHub</a>}
           {links.linkedin && <a href={links.linkedin} rel="me">LinkedIn</a>}
+          {links.medium && <a href={links.medium} rel="me">Medium</a>}
           {links.instagram && <a href={links.instagram} rel="me">Instagram</a>}
           <a href={href(lang, '/rss.xml')}>{t(lang, 'footer.rss')}</a>
         </nav>
