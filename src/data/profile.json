@@ -135,11 +135,11 @@
     "tr": "Yeşil bir orman yolunda Fatih"
   },
   "workLine": {
-    "en": "Site Reliability Engineer. I keep production Kubernetes, CI/CD and observability running.",
-    "tr": "Site Reliability Engineer. Production Kubernetes, CI/CD ve izleme sistemlerini ayakta tutuyorum."
+    "tr": "Kubernetes'ten izlemeye, sistemlerin ayakta kalmasını sağlıyorum.",
+    "en": "From Kubernetes to monitoring, I keep systems up and running."
   },
   "lifeLine": {
-    "en": "Off the clock I travel, cook, discover new places and meet new people, and I write about it here.",
-    "tr": "İş dışında geziyor, yemek yapıyor, yeni yerler keşfedip yeni insanlarla tanışıyor ve bunları burada yazıyorum."
+    "tr": "Yeni yerler, yeni insanlar, yeni tarifler; hepsini burada anlatıyorum.",
+    "en": "New places, new people, new recipes; I share them all here."
   }
 }
