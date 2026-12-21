@@ -1,7 +1,6 @@
 # Her push'ta siteyi derleyip Cloudflare Pages'e yayınlar.
 # Pipeline değişkenleri (Pipelines > Edit > Variables):
 #   CLOUDFLARE_API_TOKEN  (secret)  izin: Account > Cloudflare Pages > Edit
-#   CLOUDFLARE_ACCOUNT_ID           867a48bdaf023497ee206db40c705fe1
 trigger:
   branches:
     include: [main]
@@ -13,6 +12,7 @@ pool:
 
 variables:
   SITE_URL: https://fatihayd.in
+  CLOUDFLARE_ACCOUNT_ID: 867a48bdaf023497ee206db40c705fe1
 
 steps:
   - task: NodeTool@0
