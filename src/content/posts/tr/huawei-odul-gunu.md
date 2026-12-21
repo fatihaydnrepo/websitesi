@@ -17,8 +17,8 @@ Etkinlik öğlen 12'de başladı, akşam 5'e kadar sürdü. Konuşmalarda bulut 
 
 ![Çerçeveli HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
 
+Gün boyunca bir sürü kişiyle de tanıştım. Bu tür etkinliklere gitmenin ne kadar işe yaradığını bir kez daha gördüm. Bana destek olan herkese teşekkür ederim.
+
 ## HCCDP nedir?
 
 Huawei Cloud'un geliştirici sertifikalarının profesyonel seviyesi. Bir altı HCCDA, bir üstü HCCDE. Benimki Solution Architectures alanında, yani bulutta bir çözümün mimarisini kurmakla ilgili. Sınava 29 Ağustos 2024'te girdim.
-
-Gün boyunca bir sürü kişiyle de tanıştım. Bu tür etkinliklere gitmenin ne kadar işe yaradığını bir kez daha gördüm. Bana destek olan herkese teşekkür ederim.
