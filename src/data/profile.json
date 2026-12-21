@@ -121,14 +121,28 @@
       "Mountains and new places",
       "Cooking",
       "History and ancient cities",
-      "Meeting new people"
+      "Meeting new people",
+      "Philosophy",
+      "Games",
+      "Learning languages",
+      "Camping and hiking",
+      "Local food",
+      "Photography",
+      "Home lab"
     ],
     "tr": [
       "Bisiklet ve motosiklet",
       "Dağlar ve yeni yerler",
       "Mutfak",
       "Tarih ve antik şehirler",
-      "Yeni insanlar"
+      "Yeni insanlar",
+      "Felsefe",
+      "Oyunlar",
+      "Dil öğrenmek",
+      "Kamp ve doğa yürüyüşü",
+      "Yerel lezzetler",
+      "Fotoğraf çekmek",
+      "Home lab"
     ]
   },
   "hero": "/uploads/hero.jpg",
