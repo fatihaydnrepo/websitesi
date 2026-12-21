@@ -7,18 +7,16 @@ cover: /uploads/zirve-kapak.jpg
 coverAlt: Sahnede el sıkışma anı
 ---
 
-26 Şubat 2025'te İstanbul'da Logosoft & Huawei Cloud İş Ortakları Zirvesi'ne katıldım. HCCDP sertifikam için bir de ödül verdiler. Üzerinden epey zaman geçti ama güzel bir gündü, burada da dursun istedim.
+2025'in Şubat ayında Logosoft & Huawei Cloud İş Ortakları Zirvesi için Bomonti'deki Hilton'daydım. HCCDP sertifikam için bana da bir ödül verdiler, bu fotoğraflar o günden.
 
 ![Zirve panosunun önünde](/uploads/zirve-pano.jpg)
 
-Etkinlik öğlen 12'de başladı, akşam 5'e kadar sürdü. Konuşmalarda bulut ve yapay zekâ vardı.
+Öğleden akşama kadar bulut ve yapay zekâ konuşuldu. Benim için günün güzel tarafı, aralarda aynı işlerle uğraşan insanlarla tanışıp sohbet etmek oldu.
 
-Ödül için sahneye çıkarken oldukça heyecanlıydım. Çerçeveli sertifikayla bir Huawei Watch GT 5 verdiler. Yerime dönünce ikisini masaya koyup fotoğrafını çektim.
+Sıra ödüllere gelip adım okununca epey heyecanlandım. Sahneden çerçeveli sertifikam ve bir Huawei Watch GT 5 ile indim, masaya oturunca da ilk iş bu fotoğrafı çektim.
 
 ![Çerçeveli HCCDP sertifikası ve Huawei Watch GT 5](/uploads/zirve-sertifika.jpg)
 
-Gün boyunca bir sürü kişiyle de tanıştım. Bu tür etkinliklere gitmenin ne kadar işe yaradığını bir kez daha gördüm. Bana destek olan herkese teşekkür ederim.
+HCCDP'yi bilmeyenler için: Huawei Cloud'un profesyonel seviyedeki geliştirici sertifikası. Benimki Solution Architectures alanında, yani konusu bulutta bir sistemin mimarisini kurmak. Sınavına 2024'ün Ağustos sonunda girmiştim, ödül de altı ay sonra geldi.
 
-## HCCDP nedir?
-
-Huawei Cloud'un geliştirici sertifikalarının profesyonel seviyesi. Bir altı HCCDA, bir üstü HCCDE. Benimki Solution Architectures alanında, yani bulutta bir çözümün mimarisini kurmakla ilgili. Sınava 29 Ağustos 2024'te girdim.
+O dönem bana destek olan herkese teşekkürler.
