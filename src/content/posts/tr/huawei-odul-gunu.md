@@ -1,5 +1,5 @@
 ---
-title: Bomonti'de bir ödül günü
+title: Bu saatin bir hikâyesi var
 description: 26 Şubat 2025, Hilton İstanbul Bomonti
 date: 2026-12-21
 category: notes
@@ -11,7 +11,7 @@ Zaman zaman günlük olarak taktığım bir Huawei Watch GT 5 var, hâlâ en sev
 
 2024'ün Ağustos sonunda Huawei Cloud'un HCCDP sınavına girdim. Profesyonel seviye bir sertifika, benimki de Solution Architectures alanında. Kısaca şunu soruyor: bulutta bir sistem kuracaksan neyi nereye koyarsın?
 
-Altı ay sonra o sertifika beni Bomonti'deki Hilton'a götürdü. Logosoft ile Huawei Cloud'un iş ortakları zirvesi vardı, HCCDP için bana da ödül vereceklerdi. Tabii panonun önünde poz vermeden olmazdı.
+Altı ay sonra o sertifika beni Bomonti'deki Hilton'a götürdü. Logosoft ile Huawei Cloud'un iş ortakları zirvesi vardı. Tabii panonun önünde poz vermeden olmazdı.
 
 ![Zirve panosunun önünde](/uploads/zirve-pano.jpg)
 
