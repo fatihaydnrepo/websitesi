@@ -10,7 +10,7 @@ export const ui = {
     'nav.writing': 'Writing',
     'nav.about': 'About',
     'medium.title': 'Technical articles',
-    'medium.intro': 'Technical articles I wrote, newest first. My profile:',
+    'medium.intro': 'Technical articles I wrote. The newest are at the top. My profile:',
     'cat.travel': 'Travel',
     'cat.food': 'Food',
     'cat.notes': 'Notes',

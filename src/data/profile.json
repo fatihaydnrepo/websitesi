@@ -6,21 +6,21 @@
     "tr": "Site Reliability Engineer (SRE)"
   },
   "intro": {
-    "en": "I write about the places I travel to, the food I cook and the things I build. By day I am a Site Reliability Engineer.",
+    "en": "I write about the places I visit, the food I cook and the things I build. My job is Site Reliability Engineer.",
     "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
   },
   "about": {
-    "en": "I'm a Site Reliability Engineer. I work on distributed systems that are reliable, scalable and observable: systems that stay up, grow without pain and tell you what is going on inside them.\n\nMost of my day is about production. I run container platforms, design deployment pipelines, and build the monitoring and alerting that shows a problem before users feel it. When something breaks, I dig through metrics, logs and traces down to the root cause, fix it, and write it up so it doesn't happen again.\n\nI like building things from scratch and turning repetitive work into automation. Clear dashboards, quiet on-call nights and good post-mortems make me happy.\n\nThis blog is my notebook. I write about the places I travel to, the dishes I cook and the technical things I learn along the way.",
+    "en": "I'm a Site Reliability Engineer. I work on big systems and keep them working well. They should stay up, grow when needed and show what is happening inside them.\n\nMost of my day is about live systems. I look after container platforms, build deployment pipelines and set up monitoring and alerts, so we see a problem before users do. When something breaks, I look at metrics, logs and traces to find the real cause. Then I fix it and write a short report, so it doesn't happen again.\n\nI like building things from zero and turning boring, repeated work into automation. Clear dashboards, quiet nights on call and good reports make me happy.\n\nThis blog is my notebook. I write about the places I visit, the food I cook and the technical things I learn.",
     "tr": "Site Reliability Engineer'ım. Güvenilir, ölçeklenebilir ve gözlemlenebilir dağıtık sistemler üzerinde çalışıyorum: ayakta kalan, zorlanmadan büyüyen ve içinde ne olup bittiğini gösteren sistemler.\n\nGünümün büyük kısmı production ile geçiyor. Container platformlarını işletiyor, deployment pipeline'ları tasarlıyor, sorunları kullanıcı hissetmeden gösteren izleme ve alarm yapıları kuruyorum. Bir şey bozulduğunda metrik, log ve trace'lerin içinden kök nedene iniyor, düzeltiyor ve bir daha olmaması için yazıya döküyorum.\n\nSıfırdan bir şey kurmayı ve tekrar eden işleri otomasyona çevirmeyi seviyorum. Net dashboard'lar, sakin nöbet geceleri ve iyi yazılmış post-mortem'ler beni mutlu ediyor.\n\nBu blog benim defterim. Gezdiğim yerleri, pişirdiğim yemekleri ve yol boyunca öğrendiğim teknik şeyleri burada yazıyorum."
   },
   "now": {
     "en": [
-      "Keeping production systems reliable as an SRE",
-      "Planning the next trip and writing about the last one",
+      "Keeping live systems running as an SRE",
+      "Planning my next trip and writing about the last one",
       "Trying a new recipe at home every weekend",
-      "Getting out on the bike whenever the weather allows",
-      "Walking around ancient cities and reading about their history",
-      "Practicing my English and meeting new people"
+      "Riding my bike when the weather is good",
+      "Visiting ancient cities and reading about their history",
+      "Practising my English and meeting new people"
     ],
     "tr": [
       "SRE olarak production sistemlerini ayakta tutuyorum",
@@ -35,19 +35,19 @@
     {
       "year": "2025–",
       "yearTr": "2025–",
-      "en": "Site Reliability Engineer: production reliability, incident response and automation",
+      "en": "Site Reliability Engineer: keeping live systems working, fixing problems and automating work",
       "tr": "Site Reliability Engineer: production güvenilirliği, olay yönetimi ve otomasyon"
     },
     {
       "year": "2025",
       "yearTr": "2025",
-      "en": "DevOps engineer: built CI/CD and on-prem container platforms from scratch",
+      "en": "DevOps engineer: built CI/CD and container platforms from zero",
       "tr": "DevOps mühendisi: sıfırdan CI/CD ve on-prem container platformları kurdum"
     },
     {
       "year": "2022–2025",
       "yearTr": "2022–2025",
-      "en": "Started with monitoring, then DevOps consultant and monitoring team lead",
+      "en": "Started in monitoring, then became a DevOps consultant and led a monitoring team",
       "tr": "Monitoring ile başladım, sonra DevOps danışmanı ve izleme ekibi lideri"
     }
   ],
@@ -157,7 +157,7 @@
   },
   "lifeLine": {
     "tr": "Yeni yerler, yeni insanlar, yeni tarifler; hepsini burada anlatıyorum.",
-    "en": "New places, new people, new recipes; I share them all here."
+    "en": "New places, new people, new recipes. I write about all of them here."
   },
   "cv": "/cv/Fatih_Aydin_CV.pdf"
 }
