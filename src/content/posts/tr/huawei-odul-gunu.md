@@ -1,7 +1,7 @@
 ---
 title: Bu saatin bir hikâyesi var
 description: 26 Şubat 2025, Hilton İstanbul Bomonti
-date: 2026-12-21
+date: 2025-02-26
 category: notes
 cover: /uploads/zirve-kapak.jpg
 coverAlt: Sahnede el sıkışma anı

@@ -1,7 +1,7 @@
 ---
 title: This watch has a story
 description: 26 February 2025, Hilton Istanbul Bomonti
-date: 2026-12-21
+date: 2025-02-26
 category: notes
 cover: /uploads/zirve-kapak.jpg
 coverAlt: Shaking hands on the stage
