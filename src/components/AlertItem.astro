@@ -1,0 +1,17 @@
+---
+import { formatDate, type Lang } from '../i18n/ui';
+import { security, type Alert } from '../i18n/security';
+
+interface Props { alert: Alert; lang: Lang }
+const { alert: v, lang } = Astro.props;
+const s = security[lang];
+const score = v.score?.toLocaleString(lang === 'tr' ? 'tr-TR' : 'en-GB', { minimumFractionDigits: 1 });
+---
+<li>
+  <span class="alert-head">
+    <a href={`https://www.cve.org/CVERecord?id=${v.id}`} rel="noopener">{v.product}</a>
+    {v.exploited && <span class="alert-flag">{s.exploited}</span>}
+  </span>
+  <span>{s.kinds[v.kind] ?? s.kinds.other}</span>
+  <span class="alert-meta">{v.id}{score && ` · ${s.score} ${score}/10`} · {formatDate(new Date(v.date), lang)}</span>
+</li>

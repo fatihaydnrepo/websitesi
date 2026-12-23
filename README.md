@@ -36,6 +36,12 @@ npm run dev      # http://localhost:4321
 npm run build    # dist/
 ```
 
+## Güvenlik kutusu
+
+Ana sayfanın altındaki kutu `scripts/security.mjs` ile her derlemede üretilir (`public/security.json`, repoya girmez).
+Kaynaklar CISA KEV ve resmî CVE listesi. Azure pipeline her gün 05:00 UTC'de siteyi yeniden derler.
+Gösterilecek ürünler script'teki `KNOWN` listesinde.
+
 ## Yayınlama
 
 Çıktı tamamen statik (`dist/`), her yerde çalışır:

@@ -7,6 +7,14 @@ trigger:
 
 pr: none
 
+# Ana sayfadaki güvenlik kutusu her gün yenilensin (05:00 UTC = Türkiye 08:00)
+schedules:
+  - cron: '0 5 * * *'
+    displayName: Günlük güvenlik listesi
+    branches:
+      include: [main]
+    always: true
+
 pool:
   vmImage: ubuntu-latest
 

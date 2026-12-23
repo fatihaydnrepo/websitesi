@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import SecurityAlerts from '../components/SecurityAlerts.astro';
 import profile from '../data/profile.json';
 import { getPosts } from '../lib/posts';
 import { t, href, type Lang } from '../i18n/ui';
@@ -48,4 +49,6 @@ const tr = lang === 'tr';
     </div>
     {latest.length ? latest.map((post) => <PostCard post={post} lang={lang} />) : <p>{t(lang, 'posts.empty')}</p>}
   </section>
+
+  <SecurityAlerts lang={lang} />
 </Base>

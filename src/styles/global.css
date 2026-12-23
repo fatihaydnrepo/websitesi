@@ -112,3 +112,14 @@ a.duo-card:hover { border-color: var(--accent); }
 
 .cv-btn { display: inline-block; margin-top: 16px; padding: 8px 16px; border: 1px solid var(--accent, #7a4a2b); border-radius: 999px; color: var(--accent, #7a4a2b); text-decoration: none; font-size: 0.9rem; }
 .cv-btn:hover { background: var(--accent, #7a4a2b); color: #fff; }
+
+/* Ana sayfanın altındaki küçük güvenlik kutusu */
+.alerts { display: flex; flex-direction: column; gap: 12px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 14px; font-size: 14px; line-height: 1.5; color: var(--soft); }
+.alerts p { margin: 0; }
+.alerts ul { margin: 0; padding: 0; list-style: none; }
+.alerts li { display: flex; flex-direction: column; padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.alert-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-size: 15px; font-weight: 600; }
+.alert-flag { font-size: 12px; color: #9b2c1f; }
+.alert-meta { font-size: 13px; color: var(--muted); }
+.alerts summary { cursor: pointer; color: var(--accent); }
+.alerts details ul { margin-top: 10px; }

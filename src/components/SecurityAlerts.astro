@@ -1,0 +1,31 @@
+---
+// Veri scripts/security.mjs ile derlemeden önce üretilir. Dosya yoksa kutu hiç görünmez.
+import { existsSync, readFileSync } from 'node:fs';
+import { formatDate, type Lang } from '../i18n/ui';
+import { security, type Alert } from '../i18n/security';
+import AlertItem from './AlertItem.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = security[lang];
+const file = 'public/security.json';
+const data: { updated: string; items: Alert[] } | null = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+/** Kutu küçük kalsın: gerisi açılır listede */
+const SHOWN = 3;
+---
+{data && data.items.length > 0 && (
+  <section class="alerts" aria-labelledby="alerts">
+    <h2 class="eyebrow" id="alerts">{s.title}</h2>
+    <p>{s.intro}</p>
+    <ul>{data.items.slice(0, SHOWN).map((v) => <AlertItem alert={v} lang={lang} />)}</ul>
+    {data.items.length > SHOWN && (
+      <details>
+        <summary>{s.more}</summary>
+        <ul>{data.items.slice(SHOWN).map((v) => <AlertItem alert={v} lang={lang} />)}</ul>
+      </details>
+    )}
+    <p class="alert-meta">
+      {s.sources} <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" rel="noopener">CISA</a>, <a href="https://www.cve.org" rel="noopener">CVE.org</a> · {s.updated} {formatDate(new Date(data.updated), lang)}
+    </p>
+  </section>
+)}

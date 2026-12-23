@@ -5,6 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "security": "node scripts/security.mjs",
+    "prebuild": "npm run security",
     "build": "astro build",
     "preview": "astro preview"
   },
