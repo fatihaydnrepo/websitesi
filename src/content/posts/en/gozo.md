@@ -3,6 +3,10 @@ title: The castle in Gozo is like a city
 description: Seven photos from Gozo, and the story of its castle, the Cittadella
 date: 2026-12-05
 category: travel
+location:
+  name: Gozo
+  lat: 36.0464
+  lng: 14.2392
 cover: /uploads/gz-kapak.jpg
 coverAlt: Hills and fields in steps, seen from the castle in Gozo
 ---

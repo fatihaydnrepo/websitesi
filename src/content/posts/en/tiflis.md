@@ -3,6 +3,10 @@ title: "Tbilisi: wine in one hand, a sword in the other"
 description: Six photos from Tbilisi and the short stories behind them
 date: 2026-04-23
 category: travel
+location:
+  name: Tbilisi
+  lat: 41.6925
+  lng: 44.8078
 cover: /uploads/tf-kapak.jpg
 coverAlt: The Mother of Georgia statue on a hill above old houses in Tbilisi
 ---

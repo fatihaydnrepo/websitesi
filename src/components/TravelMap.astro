@@ -1,0 +1,173 @@
+---
+import { geoBounds, geoMercator, geoPath } from 'd3-geo';
+import { feature } from 'topojson-client';
+import land50 from 'world-atlas/land-50m.json';
+import land10 from 'world-atlas/land-10m.json';
+import { postSlug, type Post } from '../lib/posts';
+import { t, href, formatDate, type Lang } from '../i18n/ui';
+
+interface Props { posts: Post[]; lang: Lang }
+const { posts, lang } = Astro.props;
+
+// Ana harita telefonda daha yüksek kırpılır; noktalar iki kırpmada da görünen alana sığdırılır.
+const MAIN = { w: 720, h: 640 };
+const FIT: [[number, number], [number, number]] = [[130, 180], [610, 370]];
+// Malta'daki yerler ana haritada üst üste bineceği için yakın plan kutusunda gösterilir.
+const INSET = { w: 150, h: 130, west: 14.17, east: 14.59, south: 35.78, north: 36.1 };
+// Malta çizgisi bu yükseklikte, iki kırpmada da kutunun arkasında biter
+const LENS_END = 480;
+const MAX_SCALE = 1400;
+// Telefonda (yaklaşık 327px) ana harita ve kutu ölçekleri
+const PHONE = { main: 327 / MAIN.w, inset: 124 / INSET.w };
+
+const places = posts.flatMap((post) => {
+  const { location } = post.data;
+  if (!location) {
+    console.warn(`[harita] ${post.id}: location yok, haritada görünmeyecek`);
+    return [];
+  }
+  const inMalta =
+    location.lng > INSET.west && location.lng < INSET.east && location.lat > INSET.south && location.lat < INSET.north;
+  return [{ post, slug: postSlug(post), inMalta, ...location, at: [location.lng, location.lat] as [number, number] }];
+});
+
+const points = (coordinates: [number, number][]) => ({ type: 'MultiPoint' as const, coordinates });
+const land = (atlas: any) => feature(atlas, atlas.objects.land) as any;
+const landPath = (shape: any, projection: ReturnType<typeof geoMercator>) => geoPath(projection).digits(1)(shape) ?? '';
+/** Sadece Malta adaları: kutunun içinde kalan kara parçaları */
+const maltaLand = () => ({
+  type: 'MultiPolygon',
+  coordinates: land(land10).features
+    .flatMap((f: any) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates))
+    .filter((coordinates: any) => {
+      const [[west, south], [east, north]] = geoBounds({ type: 'Polygon', coordinates });
+      return west > INSET.west && east < INSET.east && south > INSET.south && north < INSET.north;
+    }),
+});
+
+const main = geoMercator().fitExtent(FIT, points(places.map((p) => p.at)));
+if (main.scale() > MAX_SCALE) {
+  const center = main.invert!([370, 275])!;
+  main.scale(MAX_SCALE).center(center).translate([370, 275]);
+}
+main.clipExtent([[-2, -2], [MAIN.w + 2, MAIN.h + 2]]);
+const inset = geoMercator()
+  .fitExtent([[10, 6], [INSET.w - 10, INSET.h - 16]], points([[INSET.west, INSET.south], [INSET.east, INSET.north]]));
+
+const pins = places.map((p) => {
+  const [x, y] = (p.inMalta ? inset : main)(p.at)!;
+  const box = p.inMalta ? INSET : MAIN;
+  return { ...p, x, y, left: (x / box.w) * 100, top: (y / box.h) * 100 };
+});
+for (const [i, a] of pins.entries()) {
+  for (const b of pins.slice(i + 1)) {
+    const px = Math.hypot(a.x - b.x, a.y - b.y) * (a.inMalta ? PHONE.inset : PHONE.main);
+    if (a.inMalta === b.inMalta && px < 24) console.warn(`[harita] ${a.slug} ve ${b.slug} telefonda çok yakın`);
+  }
+}
+const mainPins = pins.filter((p) => !p.inMalta);
+const maltaPins = pins.filter((p) => p.inMalta);
+const malta = main([14.4, 35.94])!;
+const mainLand = landPath(land(land50), main);
+const insetLand = maltaPins.length ? landPath(maltaLand(), inset) : '';
+---
+{pins.length > 0 && (
+  <section class="travel-map" aria-label={t(lang, 'map.label')}>
+    <div class="map-frame">
+      <div class="map-main">
+        <svg viewBox={`0 0 ${MAIN.w} ${MAIN.h}`} aria-hidden="true">
+          <path d={mainLand} />
+          {maltaPins.length > 0 && (
+            <g class="map-lens">
+              <line x1={malta[0]} y1={malta[1]} x2={malta[0]} y2={LENS_END} />
+              <circle cx={malta[0]} cy={malta[1]} r="8" />
+            </g>
+          )}
+        </svg>
+        {mainPins.map((p) => (
+          <a class:list={['map-pin', { flip: p.left > 65 }]} href={href(lang, `/posts/${p.slug}`)} data-pin={p.slug} style={`left:${p.left.toFixed(2)}%;top:${p.top.toFixed(2)}%`}><span>{p.name}</span></a>
+        ))}
+      </div>
+      {maltaPins.length > 0 && (
+        <div class="map-inset" style={`--x:${((malta[0] / MAIN.w) * 100).toFixed(2)}%`}>
+          <svg viewBox={`0 0 ${INSET.w} ${INSET.h}`} aria-hidden="true"><path d={insetLand} /></svg>
+          <b>Malta</b>
+          {maltaPins.map((p) => (
+            <a class:list={['map-pin', { below: p.top > 60, flip: p.left > 65 }]} href={href(lang, `/posts/${p.slug}`)} data-pin={p.slug} style={`left:${p.left.toFixed(2)}%;top:${p.top.toFixed(2)}%`}><span>{p.name}</span></a>
+          ))}
+        </div>
+      )}
+    </div>
+    {pins.map(({ post, slug }) => (
+      <div class="map-card" id={`map-${slug}`} data-card={slug} hidden>
+        <a href={href(lang, `/posts/${slug}`)}>
+          {post.data.cover && <img src={post.data.cover} alt={post.data.coverAlt ?? ''} loading="lazy" width="240" height="150" />}
+          <span class="map-card-body">
+            <span class="meta">{formatDate(post.data.date, lang)}</span>
+            <strong>{post.data.title}</strong>
+            <span class="more">{t(lang, 'map.read')}</span>
+          </span>
+        </a>
+        <button type="button" aria-label={t(lang, 'map.close')}>×</button>
+      </div>
+    ))}
+  </section>
+)}
+
+<script>
+  // JS yoksa noktalar doğrudan yazıya gider.
+  const map = document.querySelector<HTMLElement>('.travel-map');
+  if (map) {
+    const pins = [...map.querySelectorAll<HTMLAnchorElement>('[data-pin]')];
+    const card = (pin: HTMLElement) => map.querySelector<HTMLElement>(`[data-card="${pin.dataset.pin}"]`)!;
+    let open: HTMLAnchorElement | undefined;
+
+    const place = () => {
+      if (!open) return;
+      const box = map.getBoundingClientRect();
+      const pin = open.getBoundingClientRect();
+      const el = card(open);
+      const x = pin.left + pin.width / 2 - box.left;
+      const y = pin.top + pin.height / 2 - box.top;
+      const above = y - el.offsetHeight - 16;
+      el.style.left = `${Math.max(8, Math.min(x - el.offsetWidth / 2, box.width - el.offsetWidth - 8))}px`;
+      el.style.top = `${above >= -box.top ? above : y + 16}px`;
+    };
+    const close = (focus = false) => {
+      if (!open) return;
+      const pin = open;
+      open = undefined;
+      card(pin).hidden = true;
+      pin.setAttribute('aria-expanded', 'false');
+      if (focus) pin.focus();
+    };
+
+    for (const pin of pins) {
+      pin.setAttribute('role', 'button');
+      pin.setAttribute('aria-expanded', 'false');
+      pin.setAttribute('aria-controls', card(pin).id);
+      // Kart, klavyede kendi noktasından hemen sonra gelsin diye odak karta taşınır.
+      pin.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        const same = open === pin;
+        close();
+        if (same) return;
+        open = pin;
+        pin.setAttribute('aria-expanded', 'true');
+        card(pin).hidden = false;
+        place();
+        if (e.detail === 0) card(pin).querySelector('a')!.focus();
+      });
+      pin.addEventListener('keydown', (e) => {
+        if (e.key === ' ') { e.preventDefault(); pin.click(); }
+      });
+      card(pin).querySelector('button')!.addEventListener('click', () => close(true));
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(true); });
+    document.addEventListener('click', (e) => {
+      if (!(e.target as Element).closest('[data-pin], .map-card')) close();
+    });
+    addEventListener('resize', place);
+  }
+</script>

@@ -3,6 +3,10 @@ title: We walked from Għar Lapsi to the Blue Grotto
 description: A walk on the south coast of Malta, and the stories along the way
 date: 2026-12-13
 category: travel
+location:
+  name: Blue Grotto
+  lat: 35.8217
+  lng: 14.456
 cover: /uploads/bg-blue-grotto.jpg
 coverAlt: The big arch of the Blue Grotto, with a sailing boat and Filfla island behind it
 ---

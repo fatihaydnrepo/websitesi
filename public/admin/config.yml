@@ -36,6 +36,15 @@ collections:
         options:
           - { label: Gezi / Travel, value: travel }
           - { label: Notlar / Notes, value: notes }
+      - name: location
+        label: Haritadaki yeri / Place on the map
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: name, label: Yer adı / Place name, widget: string, i18n: true }
+          - { name: lat, label: Enlem / Latitude, widget: number, value_type: float, i18n: duplicate }
+          - { name: lng, label: Boylam / Longitude, widget: number, value_type: float, i18n: duplicate }
       - { name: cover, label: Kapak fotoğrafı / Cover, widget: image, required: false, i18n: duplicate }
       - { name: coverAlt, label: Fotoğraf açıklaması / Cover alt text, widget: string, required: false, i18n: true }
       - { name: draft, label: Taslak / Draft, widget: boolean, default: false, i18n: duplicate }

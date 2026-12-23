@@ -3,6 +3,10 @@ title: "Antalya: they built a gate for a guest"
 description: Eight photos from Antalya and Perge, and the short stories behind them
 date: 2026-03-19
 category: travel
+location:
+  name: Antalya
+  lat: 36.8852
+  lng: 30.7086
 cover: /uploads/an-kapak.jpg
 coverAlt: The main street of Perge seen from inside a fountain, with a headless statue of a river god in front
 ---

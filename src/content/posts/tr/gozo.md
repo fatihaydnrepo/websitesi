@@ -3,6 +3,10 @@ title: Gozo'nun kalesi bir şehir gibi
 description: Gozo'dan yedi kare ve adanın kalesi Cittadella'nın hikâyesi
 date: 2026-12-05
 category: travel
+location:
+  name: Gozo
+  lat: 36.0464
+  lng: 14.2392
 cover: /uploads/gz-kapak.jpg
 coverAlt: Gozo'da kaleden görünen tepeler ve basamak basamak tarlalar
 ---

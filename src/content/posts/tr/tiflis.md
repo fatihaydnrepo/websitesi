@@ -3,6 +3,10 @@ title: Tiflis'te bir elinde şarap, bir elinde kılıç
 description: Tiflis'ten altı kare ve arkalarındaki kısa hikâyeler
 date: 2026-04-23
 category: travel
+location:
+  name: Tiflis
+  lat: 41.6925
+  lng: 44.8078
 cover: /uploads/tf-kapak.jpg
 coverAlt: Tiflis'te eski evlerin üstünde, tepede duran Gürcistan'ın Anası heykeli
 ---

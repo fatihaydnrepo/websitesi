@@ -3,6 +3,10 @@ title: Għar Lapsi'den Blue Grotto'ya yürüdük
 description: Malta'nın güney kıyısında bir yürüyüş ve yol üstündeki hikâyeler
 date: 2026-12-13
 category: travel
+location:
+  name: Blue Grotto
+  lat: 35.8217
+  lng: 14.456
 cover: /uploads/bg-blue-grotto.jpg
 coverAlt: Blue Grotto'nun büyük kemeri, arkada yelkenli ve Filfla adası
 ---

@@ -11,6 +11,8 @@ const posts = defineCollection({
     description: z.string().optional(),
     date: z.coerce.date(),
     category: z.enum(['travel', 'notes']),
+    // Gezi haritasındaki nokta. Yoksa yazı haritada görünmez.
+    location: z.object({ name: z.string(), lat: z.number(), lng: z.number() }).optional(),
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
     draft: z.boolean().default(false),

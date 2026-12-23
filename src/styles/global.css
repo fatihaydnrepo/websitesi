@@ -123,3 +123,44 @@ a.duo-card:hover { border-color: var(--accent); }
 .alert-meta { font-size: 13px; color: var(--muted); }
 .alerts summary { cursor: pointer; color: var(--accent); }
 .alerts details ul { margin-top: 10px; }
+
+/* Gezi sayfasındaki harita */
+.travel-map { position: relative; }
+.map-frame { position: relative; overflow: hidden; aspect-ratio: 12 / 7; border: 1px solid var(--line); border-radius: 14px; background: #fbf9f5; }
+.map-main { position: absolute; left: 0; top: 50%; width: 100%; aspect-ratio: 720 / 640; transform: translateY(-50%); }
+.travel-map svg { display: block; width: 100%; height: 100%; }
+.travel-map path { fill: var(--tile); stroke: #cfc4b3; stroke-width: 0.8; stroke-linejoin: round; }
+.map-lens { fill: none; stroke: var(--accent); stroke-width: 1.2; }
+.map-inset { position: absolute; bottom: 12px; left: clamp(12px, calc(var(--x) - 75px), calc(100% - 162px)); width: 150px; aspect-ratio: 150 / 130; border: 1px solid var(--accent); border-radius: 10px; background: #fbf9f5; }
+.map-inset b { position: absolute; top: 6px; right: 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.map-pin { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; color: var(--text); text-decoration: none; }
+.map-pin::before { content: ''; position: absolute; inset: 15px; border-radius: 50%; background: var(--accent); border: 2px solid #fbf9f5; box-shadow: 0 0 0 1px var(--accent); }
+.map-pin:hover::before, .map-pin[aria-expanded='true']::before { background: var(--text); box-shadow: 0 0 0 3px var(--accent); }
+.map-pin:focus-visible { outline: 2px solid var(--accent); outline-offset: -8px; border-radius: 50%; }
+.map-pin span { position: absolute; top: 50%; left: 34px; transform: translateY(-50%); white-space: nowrap; font-size: 14px; line-height: 1; font-weight: 600; text-shadow: 0 0 3px #fbf9f5, 0 0 3px #fbf9f5, 0 0 3px #fbf9f5; }
+.map-pin.flip span { left: auto; right: 34px; }
+.map-inset .map-pin span { font-size: 12px; }
+.map-pin.below span { left: 50%; right: auto; top: 38px; transform: translateX(-50%); }
+.map-card { position: absolute; z-index: 2; width: 240px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fbf9f5; box-shadow: 0 10px 30px rgb(34 32 28 / 0.18); }
+.map-card[hidden] { display: none; }
+.map-card a { display: block; color: inherit; text-decoration: none; }
+.map-card img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; background: var(--tile); }
+.map-card-body { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; }
+.map-card strong { font-family: var(--serif); font-size: 18px; line-height: 1.25; }
+.map-card a:hover strong { color: var(--accent); }
+.map-card .more { font-size: 14px; font-weight: 500; color: var(--accent); }
+.map-card button { position: absolute; top: 0; right: 0; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; font-size: 20px; line-height: 1; color: var(--text); }
+.map-card button::before { content: ''; position: absolute; inset: 8px; z-index: -1; border-radius: 50%; background: #fbf9f5; }
+@media (max-width: 640px) {
+  .map-frame { aspect-ratio: 6 / 5; }
+  .map-inset { width: 124px; left: clamp(8px, calc(var(--x) - 62px), calc(100% - 132px)); bottom: 8px; }
+  .map-pin span { font-size: 13px; }
+  .map-inset .map-pin span { font-size: 11px; }
+  .map-inset b { right: 7px; font-size: 9.5px; letter-spacing: 0.04em; }
+  .map-pin.below span { top: 33px; }
+  /* Telefonda kart haritanın altında açılır, haritayı kapatmaz */
+  .map-card { position: relative; left: auto !important; top: auto !important; width: 100%; margin-top: 12px; box-shadow: none; }
+  .map-card a { display: flex; }
+  .map-card img { width: 120px; flex: none; aspect-ratio: auto; height: auto; min-height: 120px; }
+  .map-card-body { padding-right: 44px; }
+}

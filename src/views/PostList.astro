@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import TravelMap from '../components/TravelMap.astro';
 import { getPosts } from '../lib/posts';
 import { t, href, categories, type Lang, type Category } from '../i18n/ui';
 
@@ -19,6 +20,7 @@ const title = category ? t(lang, `cat.${category}`) : t(lang, 'posts.title');
       ))}
     </nav>
   </section>
+  {category === 'travel' && <TravelMap posts={posts} lang={lang} />}
   <section class="section" style="gap: 28px">
     {posts.length ? posts.map((post) => <PostCard post={post} lang={lang} />) : <p>{t(lang, 'posts.empty')}</p>}
   </section>

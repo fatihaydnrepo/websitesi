@@ -19,6 +19,10 @@ title: Başlık
 description: Kısa özet
 date: 2026-12-19
 category: travel   # travel | notes
+location:          # gezi yazılarında: haritadaki nokta
+  name: Gozo
+  lat: 36.0464
+  lng: 14.2392
 cover: /uploads/foto.jpg   # isteğe bağlı
 draft: false
 ---
@@ -27,6 +31,12 @@ Yazı...
 ```
 
 Fotoğraflar `public/uploads/` klasörüne. Profil, "Şu sıralar", yol haritası ve yetenekler: `src/data/profile.json` (panelde *Profil*).
+
+## Gezi haritası
+
+Gezi sayfasının üstündeki harita derlemede üretilir (`src/components/TravelMap.astro`). `location` alanı olan her gezi
+yazısı bir nokta olur, harita noktalara göre kendini ayarlar. Malta'daki yerler küçük yakın plan kutusunda görünür.
+`location` eksikse veya iki nokta çok yakınsa derleme uyarı yazar.
 
 ## Geliştirme
 

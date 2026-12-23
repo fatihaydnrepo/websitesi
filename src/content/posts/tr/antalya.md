@@ -3,6 +3,10 @@ title: Antalya'da misafire kapı yapmışlar
 description: Antalya ve Perge'den sekiz kare ve arkalarındaki kısa hikâyeler
 date: 2026-03-19
 category: travel
+location:
+  name: Antalya
+  lat: 36.8852
+  lng: 30.7086
 cover: /uploads/an-kapak.jpg
 coverAlt: Perge'de çeşmenin içinden sütunlu caddeye bakış, önde başsız nehir tanrısı heykeli
 ---
