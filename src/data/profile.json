@@ -6,18 +6,17 @@
     "tr": "Site Reliability Engineer (SRE)"
   },
   "intro": {
-    "en": "I write about the places I visit, the food I cook and the things I build. My job is Site Reliability Engineer.",
-    "tr": "Gezdiğim yerleri, pişirdiğim yemekleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
+    "en": "I write about the places I visit and the things I build. My job is Site Reliability Engineer.",
+    "tr": "Gezdiğim yerleri ve uğraştığım şeyleri yazıyorum. Gündüzleri Site Reliability Engineer'ım."
   },
   "about": {
-    "en": "I'm a Site Reliability Engineer. I work on big systems and keep them working well. They should stay up, grow when needed and show what is happening inside them.\n\nMost of my day is about live systems. I look after container platforms, build deployment pipelines and set up monitoring and alerts, so we see a problem before users do. When something breaks, I look at metrics, logs and traces to find the real cause. Then I fix it and write a short report, so it doesn't happen again.\n\nI like building things from zero and turning boring, repeated work into automation. Clear dashboards, quiet nights on call and good reports make me happy.\n\nThis blog is my notebook. I write about the places I visit, the food I cook and the technical things I learn.",
-    "tr": "Site Reliability Engineer'ım. Güvenilir, ölçeklenebilir ve gözlemlenebilir dağıtık sistemler üzerinde çalışıyorum: ayakta kalan, zorlanmadan büyüyen ve içinde ne olup bittiğini gösteren sistemler.\n\nGünümün büyük kısmı production ile geçiyor. Container platformlarını işletiyor, deployment pipeline'ları tasarlıyor, sorunları kullanıcı hissetmeden gösteren izleme ve alarm yapıları kuruyorum. Bir şey bozulduğunda metrik, log ve trace'lerin içinden kök nedene iniyor, düzeltiyor ve bir daha olmaması için yazıya döküyorum.\n\nSıfırdan bir şey kurmayı ve tekrar eden işleri otomasyona çevirmeyi seviyorum. Net dashboard'lar, sakin nöbet geceleri ve iyi yazılmış post-mortem'ler beni mutlu ediyor.\n\nBu blog benim defterim. Gezdiğim yerleri, pişirdiğim yemekleri ve yol boyunca öğrendiğim teknik şeyleri burada yazıyorum."
+    "en": "I'm a Site Reliability Engineer. I work on big systems and keep them working well. They should stay up, grow when needed and show what is happening inside them.\n\nMost of my day is about live systems. I look after container platforms, build deployment pipelines and set up monitoring and alerts, so we see a problem before users do. When something breaks, I look at metrics, logs and traces to find the real cause. Then I fix it and write a short report, so it doesn't happen again.\n\nI like building things from zero and turning boring, repeated work into automation. Clear dashboards, quiet nights on call and good reports make me happy.\n\nThis blog is my notebook. I write about the places I visit and the technical things I learn.",
+    "tr": "Site Reliability Engineer'ım. Güvenilir, ölçeklenebilir ve gözlemlenebilir dağıtık sistemler üzerinde çalışıyorum: ayakta kalan, zorlanmadan büyüyen ve içinde ne olup bittiğini gösteren sistemler.\n\nGünümün büyük kısmı production ile geçiyor. Container platformlarını işletiyor, deployment pipeline'ları tasarlıyor, sorunları kullanıcı hissetmeden gösteren izleme ve alarm yapıları kuruyorum. Bir şey bozulduğunda metrik, log ve trace'lerin içinden kök nedene iniyor, düzeltiyor ve bir daha olmaması için yazıya döküyorum.\n\nSıfırdan bir şey kurmayı ve tekrar eden işleri otomasyona çevirmeyi seviyorum. Net dashboard'lar, sakin nöbet geceleri ve iyi yazılmış post-mortem'ler beni mutlu ediyor.\n\nBu blog benim defterim. Gezdiğim yerleri ve yol boyunca öğrendiğim teknik şeyleri burada yazıyorum."
   },
   "now": {
     "en": [
       "Keeping live systems running as an SRE",
       "Planning my next trip and writing about the last one",
-      "Trying a new recipe at home every weekend",
       "Riding my bike when the weather is good",
       "Visiting ancient cities and reading about their history",
       "Practising my English and meeting new people"
@@ -25,7 +24,6 @@
     "tr": [
       "SRE olarak production sistemlerini ayakta tutuyorum",
       "Bir sonraki geziyi planlıyor, öncekini yazıyorum",
-      "Her hafta sonu evde yeni bir tarif deniyorum",
       "Hava izin verdikçe bisiklete atlıyorum",
       "Antik şehirleri geziyor, tarihlerini okuyorum",
       "İngilizcemi geliştiriyor, yeni insanlarla tanışıyorum"
@@ -120,28 +118,24 @@
     "en": [
       "Cycling and motorcycles",
       "Mountains and new places",
-      "Cooking",
       "History and ancient cities",
       "Meeting new people",
       "Philosophy",
       "Games",
       "Learning languages",
       "Camping and hiking",
-      "Local food",
       "Photography",
       "Home lab"
     ],
     "tr": [
       "Bisiklet ve motosiklet",
       "Dağlar ve yeni yerler",
-      "Mutfak",
       "Tarih ve antik şehirler",
       "Yeni insanlar",
       "Felsefe",
       "Oyunlar",
       "Dil öğrenmek",
       "Kamp ve doğa yürüyüşü",
-      "Yerel lezzetler",
       "Fotoğraf çekmek",
       "Home lab"
     ]
@@ -156,8 +150,8 @@
     "en": "From Kubernetes to monitoring, I keep systems up and running."
   },
   "lifeLine": {
-    "tr": "Yeni yerler, yeni insanlar, yeni tarifler; hepsini burada anlatıyorum.",
-    "en": "New places, new people, new recipes. I write about all of them here."
+    "tr": "Yeni yerler, yeni insanlar; hepsini burada anlatıyorum.",
+    "en": "New places and new people. I write about all of them here."
   },
   "cv": "/cv/Fatih_Aydin_CV.pdf"
 }

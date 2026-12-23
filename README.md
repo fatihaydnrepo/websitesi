@@ -18,7 +18,7 @@ Yerelde: `npm run dev` çalıştır, Chrome/Edge'de `http://localhost:4321/admin
 title: Başlık
 description: Kısa özet
 date: 2026-12-19
-category: travel   # travel | food | notes
+category: travel   # travel | notes
 cover: /uploads/foto.jpg   # isteğe bağlı
 draft: false
 ---

@@ -10,7 +10,7 @@ const posts = defineCollection({
     title: z.string(),
     description: z.string().optional(),
     date: z.coerce.date(),
-    category: z.enum(['travel', 'food', 'notes']),
+    category: z.enum(['travel', 'notes']),
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
     draft: z.boolean().default(false),

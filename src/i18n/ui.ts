@@ -2,7 +2,7 @@ export const languages = { en: 'English', tr: 'Türkçe' } as const;
 export type Lang = keyof typeof languages;
 export const defaultLang: Lang = 'en';
 
-export const categories = ['travel', 'food', 'notes'] as const;
+export const categories = ['travel', 'notes'] as const;
 export type Category = (typeof categories)[number];
 
 export const ui = {
@@ -12,7 +12,6 @@ export const ui = {
     'medium.title': 'Technical articles',
     'medium.intro': 'Technical articles I wrote. The newest are at the top. My profile:',
     'cat.travel': 'Travel',
-    'cat.food': 'Food',
     'cat.notes': 'Notes',
     'home.hello': "Hey, I'm",
     'home.now': 'Now',
@@ -45,7 +44,6 @@ export const ui = {
     'medium.title': 'Teknik yazılar',
     'medium.intro': 'Yazdığım teknik yazılar, yeniden eskiye. Profilim:',
     'cat.travel': 'Gezi',
-    'cat.food': 'Yemek',
     'cat.notes': 'Notlar',
     'home.hello': 'Selam, ben',
     'home.now': 'Şu sıralar',

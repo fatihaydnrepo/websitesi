@@ -31,9 +31,9 @@ const tr = lang === 'tr';
     </a>
     <div class="duo-card">
       <span class="eyebrow">{tr ? 'Hayat' : 'Life'}</span>
-      <strong>{tr ? 'Gezi ve yemek' : 'Travel & food'}</strong>
-      <span>{tr ? 'Gezdiğim yerler, pişirdiklerim.' : 'Places I go, things I cook.'}</span>
-      <span class="more"><a href={href(lang, '/category/travel')}>{t(lang, 'cat.travel')} →</a> <a href={href(lang, '/category/food')}>{t(lang, 'cat.food')} →</a></span>
+      <strong>{t(lang, 'cat.travel')}</strong>
+      <span>{tr ? 'Gezdiğim yerler.' : 'Places I go.'}</span>
+      <span class="more"><a href={href(lang, '/category/travel')}>{t(lang, 'cat.travel')} →</a></span>
     </div>
   </section>
 
