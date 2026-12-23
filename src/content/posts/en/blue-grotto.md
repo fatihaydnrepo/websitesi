@@ -13,7 +13,7 @@ When you look at the photos from our walk in Malta, you notice something. The pl
 
 People think the name comes from the Arabic word for "peppercorn". For such a small island, it has a surprising past. The British navy and air force used it for target practice until 1971. In 1980 it became a bird reserve. Today you can only visit it for science or education, and you need permission. So we looked at it from far away, like everyone else.
 
-This walk was an event by English Café Malta. We were about 20 people, all from different countries.
+This walk was an event by English Café Malta. We were 20 people from many different countries.
 
 The walk starts at Għar Lapsi and follows the south coast to the Blue Grotto. You have rocks on one side and the sea on the other. The tower standing alone on the hill is Ħamrija Tower.
 

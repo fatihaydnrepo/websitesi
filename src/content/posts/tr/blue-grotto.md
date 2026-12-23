@@ -13,7 +13,7 @@ Malta yürüyüşünün fotoğraflarına bakınca bir şey dikkat çekiyor: Yer 
 
 Adının Arapça "biber tanesi" kelimesinden geldiği düşünülüyor. Bu kadar küçük bir ada için şaşırtıcı bir geçmişi var: İngiliz donanması ve hava kuvvetleri 1971'e kadar burayı atış hedefi olarak kullanmış. 1980'de kuş koruma alanı olmuş. Bugün adaya ancak bilim ya da eğitim için, izinle çıkılabiliyor. Biz de herkes gibi uzaktan baktık.
 
-Bu yürüyüş English Café Malta'nın etkinliğiydi. Bambaşka ülkelerden gelen yaklaşık 20 kişiydik.
+Bu yürüyüş English Café Malta'nın etkinliğiydi. Bambaşka ülkelerden gelen 20 kişiydik.
 
 Yol Għar Lapsi'den başlıyor, güney kıyısı boyunca Blue Grotto'ya gidiyor. Bir yanınız kayalık, bir yanınız deniz. Yamaçta tek başına duran kule de Ħamrija Kulesi.
 
